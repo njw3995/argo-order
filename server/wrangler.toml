@@ -1,0 +1,35 @@
+name = "argo-order"
+main = "worker.ts"
+compatibility_date = "2026-12-01"
+routes = [{ pattern = "order.argofrc.com", custom_domain = true }]
+
+[[durable_objects.bindings]]
+name = "STORE"
+class_name = "Store"
+
+[[durable_objects.bindings]]
+name = "KEYS"
+class_name = "Keys"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Store"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["Keys"]
+
+[[ratelimits]]
+name = "WRITES"
+namespace_id = "1001"
+simple = { limit = 30, period = 60 }
+
+[[ratelimits]]
+name = "DEMO"
+namespace_id = "1002"
+simple = { limit = 300, period = 60 }
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = true

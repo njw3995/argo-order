@@ -1,0 +1,657 @@
+{
+ "info": {
+  "91251A540": {
+   "partNumber": "91251A540",
+   "unitOfMeasure": "Pack of 50",
+   "parentDescription": "Black-Oxide Alloy Steel Socket Head Screw",
+   "suffixDescription": "US Origin, 1/4\"-20 Thread Size, 3/4\" Long",
+   "deliveryMessage": "Delivers Monday 3-5 pm",
+   "productStatusDat": {
+    "warningMessage": [],
+    "doNotOrderOverrideInd": false
+   },
+   "easyToOrderModel": null,
+   "pricingData": {
+    "price": "$12.42 per pack of 50",
+    "priceLevelUnitOfMeasureColumnHeader": "",
+    "priceLevels": [],
+    "shouldShowPrice": true,
+    "shouldShowComponentPrice": false,
+    "isPRUP": false,
+    "perPiecePrice": "$0.25 per piece"
+   },
+   "componentPartNumberForFriendlyUrl": "",
+   "showProductDetailLinkInd": true
+  },
+  "47065T101": {
+   "partNumber": "47065T101",
+   "unitOfMeasure": "Each",
+   "parentDescription": "T-Slotted Framing",
+   "suffixDescription": "Single Four Slot Rail, Silver, 1\" High x 1\" Wide, Solid",
+   "deliveryMessage": "Delivers in 2-4 weeks",
+   "productStatusDat": {
+    "warningMessage": [],
+    "doNotOrderOverrideInd": false
+   },
+   "easyToOrderModel": {
+    "componentSpecSpecChoices": [
+     {
+      "displayName": {
+       "fullText": "Choose a Length, ft."
+      },
+      "specChoiceParameters": [
+       {
+        "displayName": {
+         "fullText": "1/2"
+        },
+        "isSelected": false
+       },
+       {
+        "displayName": {
+         "fullText": "1"
+        },
+        "isSelected": false
+       },
+       {
+        "displayName": {
+         "fullText": "1 1/2"
+        },
+        "isSelected": false
+       }
+      ]
+     }
+    ],
+    "resolvedComponentPartNumber": "",
+    "areAllDiscreteSelectionsMade": false
+   },
+   "pricingData": {
+    "price": "$0.00 each",
+    "priceLevelUnitOfMeasureColumnHeader": "",
+    "priceLevels": [],
+    "shouldShowPrice": false,
+    "shouldShowComponentPrice": false,
+    "isPRUP": false,
+    "perPiecePrice": null
+   },
+   "componentPartNumberForFriendlyUrl": "",
+   "showProductDetailLinkInd": true
+  },
+  "47065T209": {
+   "partNumber": "47065T209",
+   "unitOfMeasure": "Each",
+   "parentDescription": "T-Slotted Framing",
+   "suffixDescription": "Single 4-Slot Rail, Silver, 1\" High x 1\" Wide, Solid, 2' Long",
+   "deliveryMessage": "Delivers Monday 3-5 pm",
+   "productStatusDat": {
+    "warningMessage": [],
+    "doNotOrderOverrideInd": false
+   },
+   "easyToOrderModel": null,
+   "pricingData": {
+    "price": "$13.82 each",
+    "priceLevelUnitOfMeasureColumnHeader": "",
+    "priceLevels": [],
+    "shouldShowPrice": true,
+    "shouldShowComponentPrice": false,
+    "isPRUP": false,
+    "perPiecePrice": null
+   },
+   "componentPartNumberForFriendlyUrl": "",
+   "showProductDetailLinkInd": true
+  },
+  "9452K11": {
+   "partNumber": "9452K11",
+   "unitOfMeasure": "Pack of 100",
+   "parentDescription": "Oil-Resistant Buna-N O-Ring",
+   "suffixDescription": "1/16 Fractional Width, Dash Number 003",
+   "deliveryMessage": "Delivers Monday 3-5 pm",
+   "productStatusDat": {
+    "warningMessage": [],
+    "doNotOrderOverrideInd": false
+   },
+   "easyToOrderModel": null,
+   "pricingData": {
+    "price": "$3.16 per pack of 100",
+    "priceLevelUnitOfMeasureColumnHeader": "Per Pack",
+    "priceLevels": [
+     {
+      "QuantityRangeMessage": "1-9 packs",
+      "PriceMessage": "$3.16",
+      "SellPrice": 3.16
+     },
+     {
+      "QuantityRangeMessage": "10-49 packs",
+      "PriceMessage": "$2.68",
+      "SellPrice": 2.68
+     },
+     {
+      "QuantityRangeMessage": "50 or more",
+      "PriceMessage": "$2.53",
+      "SellPrice": 2.53
+     }
+    ],
+    "shouldShowPrice": true,
+    "shouldShowComponentPrice": false,
+    "isPRUP": false,
+    "perPiecePrice": null
+   },
+   "componentPartNumberForFriendlyUrl": "",
+   "showProductDetailLinkInd": true
+  },
+  "60355K503": {
+   "partNumber": "60355K503",
+   "unitOfMeasure": "Each",
+   "parentDescription": "Steel Ball Bearing",
+   "suffixDescription": "Open, Trade Number R4, for 1/4\" Shaft Diameter",
+   "deliveryMessage": "Item is temporarily not available",
+   "productStatusDat": {
+    "warningMessage": [
+     {
+      "MessageSegment": "This item is no longer available.  ",
+      "TextType": 0
+     },
+     {
+      "MessageSegment": "",
+      "TextType": 3
+     },
+     {
+      "MessageSegment": "We suggest ",
+      "TextType": 4
+     },
+     {
+      "MessageSegment": "",
+      "TextType": 4
+     },
+     {
+      "MessageSegment": "60355K151",
+      "TextType": 1
+     },
+     {
+      "MessageSegment": " which is a similar ball bearing with 130 lbs static radial load cap. Vs 135 lbs and 50,000 rpm max speed vs 43,000 rpm.",
+      "TextType": 4
+     }
+    ],
+    "doNotOrderOverrideInd": true
+   },
+   "easyToOrderModel": null,
+   "pricingData": {
+    "price": "$6.11 each",
+    "priceLevelUnitOfMeasureColumnHeader": "",
+    "priceLevels": [],
+    "shouldShowPrice": true,
+    "shouldShowComponentPrice": false,
+    "isPRUP": false,
+    "perPiecePrice": null
+   },
+   "componentPartNumberForFriendlyUrl": "",
+   "showProductDetailLinkInd": true
+  }
+ },
+ "content": {
+  "displayImage": {
+   "sourcePath": "/mvD/Contents/gfx/ImageCache/912/91251A540_1ac7c29a-23b4-40e0-92e9-88fe2f01a0971683566288@100p_1683566292.png?ver=ImageNotFound"
+  }
+ },
+ "order": [
+  {
+   "PartNumber": "5233K52",
+   "Title": "Soft Masterkleer PVC Tubing for Air and Water",
+   "Details": "1/8\" ID, 1/4\" OD",
+   "Quantity": "3",
+   "UnitOfMeasure": "Each",
+   "UnitPrice": "$25.00",
+   "ShippingCommitment": "Delivers Thursday",
+   "Image": {
+    "Src": "/mvD/Contents/gfx/ImageCache/523/5233K52_774b6865-020c-4359-ad83-66cf2768a9e5@100p_1693589231.png?ver=ImageNotFound"
+   },
+   "InlineSpecChoices": {
+    "InlineAttributes": [
+     {
+      "Text": "Length, ft.",
+      "Values": [
+       {
+        "Text": "100",
+        "IsSelected": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "PartNumber": "5648K74",
+   "Title": "Firm Polyurethane Tubing for Air and Water",
+   "Details": "1/8\" ID, 1/4\" OD",
+   "Quantity": "2",
+   "UnitOfMeasure": "Each",
+   "UnitPrice": "$86.00",
+   "ShippingCommitment": "Delivers Thursday",
+   "Image": {
+    "Src": "/mvD/Contents/gfx/ImageCache/564/5648K741_09ce5c76-3484-407e-894d-e3c957218fed1754491453@100p_b33mm_1754491458.png?ver=ImageNotFound"
+   },
+   "InlineSpecChoices": {
+    "InlineAttributes": [
+     {
+      "Text": "Color",
+      "Values": [
+       {
+        "Text": "Clear Red",
+        "IsSelected": true
+       }
+      ]
+     },
+     {
+      "Text": "Length, ft.",
+      "Values": [
+       {
+        "Text": "100",
+        "IsSelected": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "PartNumber": "4012N11",
+   "Title": "Multipurpose 6061 Aluminum Rod",
+   "Details": "3/16\" Diameter",
+   "Quantity": "2",
+   "UnitOfMeasure": "Each",
+   "UnitPrice": "$3.41",
+   "ShippingCommitment": "Delivers by next week",
+   "Image": {
+    "Src": "/mvD/Contents/gfx/ImageCache/401/4012N11_408d774c-5fc8-4574-a9b6-c3ad1355d68e@100p_638019576625321819.png?ver=ImageNotFound"
+   },
+   "InlineSpecChoices": {
+    "InlineAttributes": [
+     {
+      "Text": "Length",
+      "Values": [
+       {
+        "Text": "15 1/2\"",
+        "IsSelected": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "PartNumber": "8974K33",
+   "Title": "Multipurpose 6061 Aluminum Rod",
+   "Details": "1/2\" Diameter x 6 Feet Long",
+   "Quantity": "1",
+   "UnitOfMeasure": "Each",
+   "UnitPrice": "$13.75",
+   "ShippingCommitment": "Delivers Thursday",
+   "Image": {
+    "Src": "/mvD/Contents/gfx/ImageCache/897/8974k33_09dfad3d-d478-435d-a92b-36a021acc551@100p_637843185210450683.png?ver=ImageNotFound"
+   }
+  },
+  {
+   "PartNumber": "91251A540",
+   "Title": "Black-Oxide Alloy Steel Socket Head Screw",
+   "Details": "US Origin, 1/4\"-20 Thread Size, 3/4\" Long",
+   "Quantity": "1",
+   "UnitOfMeasure": "Pack of 50 each",
+   "UnitPrice": "$12.42",
+   "ShippingCommitment": "Delivers Thursday",
+   "Image": {
+    "Src": "/mvD/Contents/gfx/ImageCache/912/91251A540_1ac7c29a-23b4-40e0-92e9-88fe2f01a0971683566288@100p_1683566292.png?ver=ImageNotFound"
+   }
+  },
+  {
+   "PartNumber": "5236K83",
+   "Title": "High-Temperature Silicone Rubber Tubing for Air and Water",
+   "Details": "Soft, Durometer 50A, 1/8\" ID, 1/4\" OD",
+   "Quantity": "1",
+   "UnitOfMeasure": "Ft.",
+   "UnitPrice": "$1.85",
+   "ShippingCommitment": "Delivery details provided upon selection",
+   "Image": {
+    "Src": "/mvD/Contents/gfx/ImageCache/523/5236K831_ef617eb3-72ac-4eda-b0da-64d71c7f7512@100p_1693589952.png?ver=ImageNotFound"
+   },
+   "InlineSpecChoices": {
+    "InlineAttributes": [
+     {
+      "Text": "Color",
+      "Values": [
+       {
+        "Text": "Blue",
+        "IsSelected": true
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "range": {
+  "partNumber": "4012N11",
+  "unitOfMeasure": "Each",
+  "parentDescription": "Multipurpose 6061 Aluminum Rod",
+  "suffixDescription": "3/16\" Diameter",
+  "deliveryMessage": "Delivers by next week",
+  "productStatusDat": {
+   "warningMessage": [],
+   "doNotOrderOverrideInd": false
+  },
+  "pricingData": {
+   "price": "$0.22 per in.",
+   "priceLevelUnitOfMeasureColumnHeader": "",
+   "priceLevels": [],
+   "shouldShowPrice": true,
+   "shouldShowComponentPrice": false,
+   "isPRUP": false,
+   "perPiecePrice": null
+  },
+  "componentPartNumberForFriendlyUrl": "",
+  "easyToOrderModel": {
+   "areAllDiscreteSelectionsMade": false,
+   "specChoiceErrorMessage": "Please specify length.",
+   "componentSpecSpecChoices": [],
+   "enumeratedRangeSpecChoices": [
+    {
+     "displayName": {
+      "fullText": "Choose a Length between 13\" and 90\" in 1/4\" increments."
+     },
+     "specChoiceParameters": [
+      {
+       "displayName": {
+        "fullText": "13\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001601510"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "13 1/4\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001610559"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "13 1/2\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001618159"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "13 3/4\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001621396"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "14\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001616157"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "14 1/4\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001615846"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "14 1/2\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001611375"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "14 3/4\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001607561"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "15\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001627802"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "15 1/4\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001597718"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "15 1/2\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001610323"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "15 3/4\""
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001594797"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "rangeChosen": {
+  "partNumber": "4012N11",
+  "unitOfMeasure": "Each",
+  "parentDescription": "Multipurpose 6061 Aluminum Rod",
+  "suffixDescription": "3/16\" Diameter",
+  "deliveryMessage": "Delivers by next week",
+  "productStatusDat": {
+   "warningMessage": [],
+   "doNotOrderOverrideInd": false
+  },
+  "pricingData": {
+   "price": "$3.41 each",
+   "priceLevelUnitOfMeasureColumnHeader": "",
+   "priceLevels": [],
+   "shouldShowPrice": true,
+   "shouldShowComponentPrice": true,
+   "isPRUP": false,
+   "perPiecePrice": null
+  },
+  "componentPartNumberForFriendlyUrl": "",
+  "easyToOrderModel": {
+   "areAllDiscreteSelectionsMade": true,
+   "specChoiceErrorMessage": "",
+   "componentSpecSpecChoices": [],
+   "enumeratedRangeSpecChoices": [
+    {
+     "displayName": {
+      "fullText": "Length"
+     },
+     "specChoiceParameters": [
+      {
+       "displayName": {
+        "fullText": "15 1/2\""
+       },
+       "isSelected": true,
+       "attrValueIds": [
+        "10000001610323"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "tubingOpen": {
+  "partNumber": "5648K74",
+  "unitOfMeasure": "Each",
+  "parentDescription": "Firm Polyurethane Tubing for Air and Water",
+  "suffixDescription": "1/8\" ID, 1/4\" OD",
+  "deliveryMessage": "Delivers in 2-4 weeks",
+  "productStatusDat": {
+   "warningMessage": [],
+   "doNotOrderOverrideInd": false
+  },
+  "pricingData": {
+   "price": "$0.86 per ft.",
+   "priceLevelUnitOfMeasureColumnHeader": "",
+   "priceLevels": [],
+   "shouldShowPrice": true,
+   "shouldShowComponentPrice": false,
+   "isPRUP": false,
+   "perPiecePrice": null
+  },
+  "componentPartNumberForFriendlyUrl": "",
+  "easyToOrderModel": {
+   "areAllDiscreteSelectionsMade": false,
+   "specChoiceErrorMessage": "Please specify length.",
+   "componentSpecSpecChoices": [
+    {
+     "displayName": {
+      "fullText": "Color"
+     },
+     "specChoiceParameters": [
+      {
+       "displayName": {
+        "fullText": "Clear Red"
+       },
+       "isSelected": true,
+       "attrValueIds": [
+        "10000001522000",
+        "10000000021322"
+       ]
+      }
+     ]
+    },
+    {
+     "displayName": {
+      "fullText": "Choose a Length, ft."
+     },
+     "specChoiceParameters": [
+      {
+       "displayName": {
+        "fullText": "25"
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001612988"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "50"
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001623806"
+       ]
+      },
+      {
+       "displayName": {
+        "fullText": "100"
+       },
+       "isSelected": false,
+       "attrValueIds": [
+        "10000001613252"
+       ]
+      }
+     ]
+    }
+   ],
+   "enumeratedRangeSpecChoices": []
+  }
+ },
+ "tubing": {
+  "partNumber": "5648K74",
+  "unitOfMeasure": "Each",
+  "parentDescription": "Firm Polyurethane Tubing for Air and Water",
+  "suffixDescription": "1/8\" ID, 1/4\" OD",
+  "deliveryMessage": "Delivers Thursday",
+  "productStatusDat": {
+   "warningMessage": [],
+   "doNotOrderOverrideInd": false
+  },
+  "pricingData": {
+   "price": "$86.00 each",
+   "priceLevelUnitOfMeasureColumnHeader": "",
+   "priceLevels": [],
+   "shouldShowPrice": true,
+   "shouldShowComponentPrice": true,
+   "isPRUP": false,
+   "perPiecePrice": null
+  },
+  "componentPartNumberForFriendlyUrl": "5648K386",
+  "easyToOrderModel": {
+   "areAllDiscreteSelectionsMade": true,
+   "specChoiceErrorMessage": "",
+   "componentSpecSpecChoices": [
+    {
+     "displayName": {
+      "fullText": "Color"
+     },
+     "specChoiceParameters": [
+      {
+       "displayName": {
+        "fullText": "Clear Red"
+       },
+       "isSelected": true,
+       "attrValueIds": [
+        "10000000021322",
+        "10000001522000"
+       ]
+      }
+     ]
+    },
+    {
+     "displayName": {
+      "fullText": "Length, ft."
+     },
+     "specChoiceParameters": [
+      {
+       "displayName": {
+        "fullText": "100"
+       },
+       "isSelected": true,
+       "attrValueIds": [
+        "10000001613252"
+       ]
+      }
+     ]
+    }
+   ],
+   "enumeratedRangeSpecChoices": []
+  }
+ }
+}

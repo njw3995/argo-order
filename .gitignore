@@ -1,0 +1,11 @@
+node_modules
+.output
+.wxt
+*.zip
+.env
+.wrangler
+.dev.vars
+
+server/public/demo
+server/demo/sites
+server/demo/catalog.json

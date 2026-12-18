@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argo Order</title>
+<meta name="description" content="One parts list across 17 FRC vendors. Add from any product page, then fill each vendor's cart in one click.">
+<meta property="og:title" content="Argo Order">
+<meta property="og:description" content="One parts list across 17 FRC vendors.">
+<meta property="og:image" content="https://order.argofrc.com/og.jpg">
+<link rel="icon" href="/icon.png">
+<style>
+:root {
+  color-scheme: dark;
+  --background: #090b12; --foreground: #f7f8fb; --card: #111620; --muted-foreground: #a4adbd;
+  --primary: #2c45c3; --primary-bright: #8295ff; --border: #252d3b; --input: #303a4b; --radius: 12px;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --background: #f4f6fb; --foreground: #1b1f2a; --card: #ffffff; --muted-foreground: #5b6275;
+    --primary-bright: #2c45c3; --border: #e1e5ef; --input: #cfd5e3;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--background); color: var(--foreground); font: 15px/1.55 'Segoe UI Variable', 'Segoe UI', ui-sans-serif, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--primary-bright); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-inline: 24px; }
+nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 650; letter-spacing: -0.01em; color: var(--foreground); text-decoration: none; }
+.brand img { width: 24px; height: 24px; image-rendering: pixelated; }
+.brand span, h1 span { color: var(--primary-bright); }
+.button { display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--input); background: color-mix(in srgb, var(--input) 30%, transparent); color: var(--foreground); font-size: 12px; font-weight: 500; text-decoration: none; }
+.button.primary { background: var(--primary); border-color: transparent; color: #fff; min-height: 36px; padding: 0 16px; font-size: 13px; }
+.hero { padding-block: 64px 24px; text-align: center; }
+.hero .button { min-height: 36px; padding: 0 16px; font-size: 13px; margin: 0 3px; }
+h1 { margin: 0; font-size: clamp(32px, 5vw, 48px); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+.lead { margin: 14px auto 24px; max-width: 32em; color: var(--muted-foreground); font-size: 16px; }
+.frame { border-radius: calc(var(--radius) * 1.35); overflow: hidden; border: 1px solid var(--border); background: var(--card); box-shadow: 0 24px 64px rgb(0 0 0 / 0.35); }
+.frame img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; }
+.hero .frame { margin: 48px auto 0; max-width: 1280px; }
+.hero.wrap { max-width: 1328px; }
+.story { display: grid; grid-template-columns: 300px 1fr; gap: 40px; max-width: 1640px; margin: 0 auto; padding-inline: 24px; }
+.stage { position: sticky; top: 0; height: 100vh; display: flex; align-items: center; justify-content: center; }
+.stage .frame { position: relative; width: min(100%, (100vh - 48px) * 1.6); box-shadow: 0 32px 96px rgb(0 0 0 / 0.45); }
+.stage img { position: absolute; inset: 0; opacity: 0; transition: opacity 0.3s; }
+.stage img:first-child { position: relative; }
+.stage img.on { opacity: 1; }
+.tag { display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--primary-bright) 40%, transparent); background: color-mix(in srgb, var(--primary-bright) 16%, transparent); color: var(--primary-bright); font-size: 11px; font-weight: 650; }
+.story h2 { margin: 10px 0 6px; font-size: 20px; font-weight: 650; letter-spacing: -0.01em; line-height: 1.25; }
+.story p { margin: 0; color: var(--muted-foreground); font-size: 14px; }
+.step { min-height: 100vh; display: flex; align-items: center; }
+.text { padding: 14px 16px 16px; border-radius: calc(var(--radius) * 1.35); border: 1px solid var(--border); background: var(--card); opacity: 0.45; transition: opacity 0.25s, background 0.25s; }
+.step.on .text { opacity: 1; background: linear-gradient(135deg, color-mix(in srgb, var(--primary) 30%, var(--card)), var(--card)); }
+.text .frame { display: none; }
+.vendors { margin-block: 24px 80px; padding: 14px 16px 16px; border-radius: calc(var(--radius) * 1.35); border: 1px solid var(--border); background: var(--card); }
+.vendors h2 { margin: 0 0 10px; font-size: 14px; font-weight: 650; }
+.vendors ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.vendors li { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-foreground); font-size: 13px; }
+footer { border-top: 1px solid var(--border); padding-block: 20px 32px; color: var(--muted-foreground); font-size: 12px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+footer a { color: var(--muted-foreground); text-decoration: none; margin-left: 16px; }
+footer a:hover { color: var(--foreground); }
+@media (max-width: 860px) {
+  .story { display: block; padding-block: 32px; }
+  .stage { display: none; }
+  .step { min-height: 0; display: block; padding-block: 16px; }
+  .text { opacity: 1; }
+  .text .frame { display: block; margin-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .text, .stage img { transition: none; } }
+.step .text p + p { margin-top: 8px; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav>
+    <a class="brand" href="/"><img src="/icon.png" alt=""><div><span>Argo</span> Order</div></a>
+    <a class="button" href="https://chromewebstore.google.com/detail/argo-order/dicnneaepnhbgcdjeekhhnliofellehg">Add to Chrome</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1>One parts list for<br>every <span>FRC</span> vendor</h1>
+    <p class="lead">Add parts from the vendor sites you already use, keep them in one list, and fill each vendor's cart when it's time to order.</p>
+    <a class="button primary" href="/demo/">Try the demo</a>
+    <a class="button" href="#how">See how it works</a>
+    <div class="frame"><img src="/hero.webp" alt="The Argo Order panel open beside a REV Robotics product page, showing an order across 14 vendors"></div>
+  </section>
+
+  <section class="story" id="how">
+    <div class="steps">
+      <article class="step" data-clip="add">
+        <div class="text"><span class="tag">1 · Add</span>
+        <h2>Add from the page you're on</h2>
+        <p>Every product page gets an Add to Argo Order button next to the vendor's own. Options and quantity come with it.</p>
+        <div class="frame"><img src="/clips/add.webp" alt="Adding an elevator block from West Coast Products" loading="lazy"></div></div>
+      </article>
+      <article class="step" data-clip="list">
+        <div class="text"><span class="tag">2 · Review</span>
+        <h2>See the whole order at once</h2>
+        <p>Totals for each vendor and for the order, with live prices and stock. Group parts by vendor, subteam or priority.</p>
+        <div class="frame"><img src="/clips/list.webp" alt="Opening the full order on CTR Electronics and scrolling it" loading="lazy"></div></div>
+      </article>
+      <article class="step" data-clip="change">
+        <div class="text"><span class="tag">3 · Edit</span>
+        <h2>Change anything in place</h2>
+        <p>Quantities, subteams, priorities and notes. Undo is one click away.</p>
+        <div class="frame"><img src="/clips/change.webp" alt="Changing quantity, subteam, priority and notes on a Thrifty Nova" loading="lazy"></div></div>
+      </article>
+      <article class="step" data-clip="swap">
+        <div class="text"><span class="tag">4 · Compare</span>
+        <h2>Find the same part somewhere else</h2>
+        <p>See matching parts from other vendors with the price difference, and swap with one click.</p>
+        <div class="frame"><img src="/clips/swap.webp" alt="Swapping a REV SPARK MAX for the same controller at AndyMark" loading="lazy"></div></div>
+      </article>
+      <article class="step" data-clip="send">
+        <div class="text"><span class="tag">5 · Order</span>
+        <h2>Send it straight to the cart</h2>
+        <p>Argo Order fills the vendor's real cart, replacing what's there or adding to it. You check out with the vendor as usual.</p>
+        <div class="frame"><img src="/clips/send.webp" alt="Sending two items to the AndyMark cart" loading="lazy"></div></div>
+      </article>
+      <article class="step" data-clip="share">
+        <div class="text"><span class="tag">6 · Share</span>
+        <h2>Share it as a link</h2>
+        <p>Mentors can review the order from any browser. The link stays up to date as you edit.</p>
+        <p>Import a parts list from a spreadsheet, and export to CSV, Excel or a Google Sheet that follows the order.</p>
+        <div class="frame"><img src="/clips/share.webp" alt="Copying a share link on Limelight Vision and opening the shared order" loading="lazy"></div></div>
+      </article>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="frame">
+        <img src="/clips/add.webp" alt="" data-clip="add" class="on">
+        <img src="/clips/list.webp" alt="" data-clip="list" loading="lazy">
+        <img src="/clips/change.webp" alt="" data-clip="change" loading="lazy">
+        <img src="/clips/swap.webp" alt="" data-clip="swap" loading="lazy">
+        <img src="/clips/send.webp" alt="" data-clip="send" loading="lazy">
+        <img src="/clips/share.webp" alt="" data-clip="share" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="vendors">
+      <h2>Works with</h2>
+      <ul>
+        <li>West Coast Products</li><li>REV Robotics</li><li>CTR Electronics</li><li>AndyMark</li><li>The Thrifty Bot</li>
+        <li>Limelight Vision</li><li>SWYFT Robotics</li><li>Swerve Drive Specialties</li><li>DigiKey</li><li>Mouser</li>
+        <li>Pololu</li><li>Powerwerx</li><li>McMaster-Carr</li><li>Grainger</li><li>Home Depot</li><li>Lowe's</li><li>Amazon</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Argo Order is not affiliated with any vendor or with FIRST.</span>
+    <span><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:argofrc@gmail.com">argofrc@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+const steps = [...document.querySelectorAll('.step')];
+const clips = [...document.querySelectorAll('.stage img')];
+const blobs = {};
+const show = (name) => {
+  for (const s of steps) s.classList.toggle('on', s.dataset.clip === name);
+  for (const c of clips) {
+    const on = c.dataset.clip === name;
+    if (on && !c.classList.contains('on')) {
+      blobs[name] ??= fetch(`/clips/${name}.webp`).then((r) => r.blob());
+      blobs[name].then((b) => { URL.revokeObjectURL(c.src); c.src = URL.createObjectURL(b); });
+    }
+    c.classList.toggle('on', on);
+  }
+};
+const io = new IntersectionObserver((seen) => {
+  const hit = seen.find((e) => e.isIntersecting);
+  if (hit) show(hit.target.dataset.clip);
+}, { rootMargin: '-45% 0px -45% 0px' });
+steps.forEach((s) => io.observe(s));
+show('add');
+</script>
+</body>
+</html>

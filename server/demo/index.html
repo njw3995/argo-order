@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Argo Order demo</title>
+<link rel="icon" href="/icon.png">
+<style>
+html, body { height: 100%; margin: 0; }
+body { display: flex; flex-direction: column; background: #dfe2ea; font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1b1f2a; }
+nav { display: flex; align-items: flex-end; gap: 2px; padding: 6px 10px 0; overflow-x: auto; }
+nav button { flex: none; padding: 7px 14px; border: 0; border-radius: 9px 9px 0 0; background: transparent; color: #4a5162; font: inherit; font-weight: 600; cursor: pointer; }
+nav button[aria-selected="true"] { background: #fff; color: #1b1f2a; }
+nav span { margin-left: auto; padding: 7px 4px; color: #5b6272; white-space: nowrap; }
+iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+</style>
+</head>
+<body>
+<nav role="tablist" aria-label="Vendor sites"></nav>
+<iframe title="Vendor site"></iframe>
+<script src="/demo/demo.js"></script>
+<script>
+const NAMES = { wcp: 'West Coast Products', rev: 'REV Robotics', ctre: 'CTR Electronics', andymark: 'AndyMark', ttb: 'The Thrifty Bot' };
+const frame = document.querySelector('iframe');
+const nav = document.querySelector('nav');
+let shown;
+const route = () => {
+  const [, vendor, path] = location.hash.match(/^#([a-z]+)(\/.*)?$/) ?? [];
+  return SITES.includes(vendor) ? { vendor, path: path ?? '/' } : { vendor: SITES[0], path: '/' };
+};
+function show() {
+  const { vendor, path } = route();
+  nav.innerHTML = SITES.map((id) => `<button role="tab" aria-selected="${id === vendor}" data-vendor="${id}">${NAMES[id]}</button>`).join('') + '<span>Demo. Copies of the vendor sites, nothing can be ordered.</span>';
+  if (shown === vendor && frame.contentWindow.location.pathname + frame.contentWindow.location.search === path) return;
+  document.cookie = `demo=${vendor}; path=/; SameSite=Lax`;
+  shown = vendor;
+  frame.src = location.origin + path;
+}
+nav.addEventListener('click', (e) => e.target.dataset.vendor && (location.hash = e.target.dataset.vendor));
+addEventListener('hashchange', show);
+frame.addEventListener('load', () => {
+  const at = frame.contentWindow.location;
+  if (at.pathname.startsWith('/demo/')) return;
+  history.replaceState(null, '', `#${shown}${at.pathname}${at.search}`);
+});
+browser.storage.onChanged.addListener((changes) => changes.sent && argoDemo.read('sentTo') && (location.hash = `${argoDemo.read('sentTo')}/cart`));
+show();
+</script>
+</body>
+</html>

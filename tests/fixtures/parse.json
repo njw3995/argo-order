@@ -1,0 +1,3143 @@
+[
+ {
+  "item": [
+   "ION Bearings",
+   "Needle Bearing - 3/4in ID",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "ION Bearings",
+   "V-Groove Bearing",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "ION Bearings",
+   "#10 Clearance Bearing - Flanged - 7/8in OD - 4 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "ION Bearings",
+   "15T Spline Bearing - Flanged - 1.125in OD - 4 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "Billet Motor Spacer for Kraken X44 Motor",
+   "",
+   "ttb"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent; its length is unknown."
+ },
+ {
+  "item": [
+   "Flanged 1/2 Inch Hex Ball Bearings",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "bearing",
+  "why": "The standard 1/2\" hex x 1.125\" OD flanged bearing."
+ },
+ {
+  "item": [
+   "Flanged 10.25mm Round Ball Bearings",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "bearing",
+  "why": "3/8\" rounded hex x 0.875\" OD flanged."
+ },
+ {
+  "item": [
+   "Rounded 1/2\" Hex Flanged 13.75mm Round Ball Bearings",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "bearing",
+  "why": "1/2\" rounded hex x 1.125\" OD flanged."
+ },
+ {
+  "item": [
+   "Hard Durometer 60A - 2 Inch Thrifty Squish Wheels",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "flex wheel",
+  "why": "Squish wheels, including the 60A versions, are compliant-style wheels."
+ },
+ {
+  "item": [
+   "Molded 95A TPU Tread for 4 Inch Swerve Wheels",
+   "4-pack",
+   "ttb"
+  ],
+  "kind": "mk4 tread",
+  "why": "TTB's page: same bolt pattern as the SDS MK4 tread; width unstated."
+ },
+ {
+  "item": [
+   "No. 10 Hole Pattern Hex Hubs",
+   "QTY 2: 3/8\" Hex Bore - Thin Hub",
+   "ttb"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "3/8 (0.375) in. Hex ID Shielded Flanged Bearing (FR6ZZL-Hex)",
+   "",
+   "andymark"
+  ],
+  "kind": "bearing",
+  "why": "3/8\" hex x 1.125\" OD x 0.313\" flanged."
+ },
+ {
+  "item": [
+   "3/8 (0.375) in. Round ID Shielded Flanged Bearing",
+   "",
+   "andymark"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   ".375\" ID x .500\" Hex OD x .313\" WD (Bronze Flanged Bushing) (6-Pack)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "Flanged Bronze Bushings",
+   "QTY 10 - 3/8\" Rounded Hex Bushing",
+   "ttb"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "1/2 in. Round ID Flanged Shielded Bearing (FR8ZZ)",
+   "",
+   "andymark"
+  ],
+  "kind": "bearing",
+  "why": "FR8ZZ is 1/2\" x 1.125\" x 5/16\" flanged."
+ },
+ {
+  "item": [
+   "17 mm ID 23 mm OD Shielded Bearing (MR6703-ZZ)",
+   "",
+   "andymark"
+  ],
+  "kind": "bearing",
+  "why": "MR6703 is 17 x 23 x 4mm."
+ },
+ {
+  "item": [
+   "Bearing, R4AZZ",
+   "",
+   "sds"
+  ],
+  "kind": "bearing",
+  "why": "R4A is 1/4\" x 3/4\" x 9/32\"."
+ },
+ {
+  "item": [
+   "Acetal Shaft Spacers",
+   "3/8\" Hex / Slide-On / 1/16\" (50 Pack)",
+   "swyft"
+  ],
+  "kind": "spacer",
+  "why": "SWYFT's 3/8\" hex acetal spacers are 0.625\" OD."
+ },
+ {
+  "item": [
+   "#10 Spacers",
+   "#10 Spacer - 2in - 10 Pack",
+   "rev"
+  ],
+  "kind": "spacer",
+  "why": "REV's #10 spacers are not 1/2\" OD; REV gives 0.375\"."
+ },
+ {
+  "item": [
+   "SDS 3.5 in. ID 4 in. OD X-Contact Bearing",
+   "",
+   "andymark"
+  ],
+  "kind": "bearing",
+  "why": "AM resells SDS's 3.5 x 4 x 0.25 X-Contact bearing."
+ },
+ {
+  "item": [
+   "Bearing, X-Contact, 3.500 x 4.000 x 0.250",
+   "",
+   "sds"
+  ],
+  "kind": "bearing",
+  "why": "Same 3.5 x 4 x 0.25 bearing; the width is the triple's third number."
+ },
+ {
+  "item": [
+   "WCP Metric Ball Bearings – 1508 8mm ID x 16mm OD x 5mm WD",
+   "",
+   "ctre"
+  ],
+  "kind": "bearing",
+  "why": "This is WCP-1508, a flanged 8 x 16 x 5mm bearing."
+ },
+ {
+  "item": [
+   "#10 Cadmium-Plated Flat Washer",
+   "",
+   "andymark"
+  ],
+  "kind": "washer",
+  "why": "A NAS620-10 washer with a 3/8\" OD."
+ },
+ {
+  "item": [
+   "10T Spline XS Pinion",
+   "",
+   "ttb"
+  ],
+  "kind": "gear",
+  "why": "Read as a 10t 20 DP SplineXS pinion with a 12t centre distance (TTB's page)."
+ },
+ {
+  "item": [
+   "SWYFT Intake Wheels",
+   "2.5\" (Pack of 4) / 1/2\" Hex",
+   "swyft"
+  ],
+  "kind": null,
+  "why": "No same-diameter equivalent at another store."
+ },
+ {
+  "item": [
+   "Spur Gear Stock",
+   "20 DP, 14.5° PA / 12 / Steel",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Gear stock has no equivalent elsewhere and never matches cut gears."
+ },
+ {
+  "item": [
+   "Robits 20 DP Gears",
+   "30",
+   "andymark"
+  ],
+  "kind": "gear",
+  "why": "Read as a 3/8 in hex nylon 20 DP gear (AndyMark's page)."
+ },
+ {
+  "item": [
+   "12t Steel Spur Gear (20 DP, CIM Motor, Pinion Only)",
+   "",
+   "wcp"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "WCP Swerve X2 Drive Double Gear (54t/38t, Steel)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve x gear",
+  "why": "Model X2, gears 54t/38t, steel."
+ },
+ {
+  "item": [
+   "WCP Swerve X2 Drive Double Gear (54t/38t, Aluminum)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve x gear",
+  "why": "Aluminum twin of WCP-1713."
+ },
+ {
+  "item": [
+   "WCP Swerve X2S (45t Bevel Gear, Steel)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve x gear",
+  "why": "Model X2S, 45t."
+ },
+ {
+  "item": [
+   "WCP Swerve X2S (45t Bevel Gear, Aluminum)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve x gear",
+  "why": "Aluminum twin of WCP-1612."
+ },
+ {
+  "item": [
+   "WCP SwerveX Central Gear (42t/30t, Steel)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve x gear",
+  "why": "Model X (from 'SwerveX'), gears 42t/30t."
+ },
+ {
+  "item": [
+   "WCP SwerveX Central Gear (42t/30t, Aluminum)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve x gear",
+  "why": "Aluminum twin of WCP-1422."
+ },
+ {
+  "item": [
+   "WCP Swerve X2 Rotation Double Gear (22t/16t, Steel)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve x gear",
+  "why": "Steel/aluminum pair WCP-1710/1711."
+ },
+ {
+  "item": [
+   "WCP Swerve X2S Drive Bevel Gear Shaft (15t, Steel)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "A gear shaft is a different part."
+ },
+ {
+  "item": [
+   "14 Tooth 20 DP  Falcon Hardware Kit",
+   "",
+   "andymark"
+  ],
+  "kind": "gear",
+  "why": "A 14t 20 DP Falcon pinion with its screws."
+ },
+ {
+  "item": [
+   "12 Tooth 20 DP Falcon Hardware Kit",
+   "",
+   "andymark"
+  ],
+  "kind": "gear",
+  "why": "A 12t 20 DP Falcon pinion with its screws."
+ },
+ {
+  "item": [
+   "12 Tooth 20 DP CIM Hardware Kit",
+   "",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "No readable bore; not asked."
+ },
+ {
+  "item": [
+   "52t Pocketed Steel Spur Gear with MotionX (20 DP, 1/2\" Hex Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "gear",
+  "why": "MotionX is not a separate attribute."
+ },
+ {
+  "item": [
+   "15t 2:1 Steel Bevel Gear (15t:30t, 12 DP, 1/2\" Hex Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "bevel gear",
+  "why": "Read with its 2:1 set ratio."
+ },
+ {
+  "item": [
+   "NEO Pinions",
+   "20DP NEO Pinion Gear - 15T Spline - 12T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "SplineXS bore, steel (REV's page)."
+ },
+ {
+  "item": [
+   "WCP 20DP Steel Spur Gear with MotionX",
+   "80t",
+   "ctre"
+  ],
+  "kind": "gear",
+  "why": "Every MotionX gear is pocketed."
+ },
+ {
+  "item": [
+   "SWYFT HTD 5mm Pulleys",
+   "14 Tooth / 9 mm",
+   "swyft"
+  ],
+  "kind": "pulley",
+  "why": "SWYFT HTD 5mm pulleys are 1/2\" hex; reads 14t, HTD 5mm, 9mm."
+ },
+ {
+  "item": [
+   "SWYFT HTD 5mm Pulleys",
+   "6PCS Pulley Bundle / 9 mm",
+   "swyft"
+  ],
+  "kind": null,
+  "why": "A bundle is never an alternative to a single pulley."
+ },
+ {
+  "item": [
+   "SWYFT Tube Endcaps",
+   "2\" x 1\" (2 Pack) / 1/8\"",
+   "swyft"
+  ],
+  "kind": "tube plug",
+  "why": "SWYFT endcaps fit tube of the same size and wall."
+ },
+ {
+  "item": [
+   "SWYFT Tube",
+   "0.125in Wall / Grid + Bearing / 2\"x1\"  Length:47\"",
+   "swyft"
+  ],
+  "kind": "box tube",
+  "why": "Grid + Bearing tube is pre-drilled 2x1 tube."
+ },
+ {
+  "item": [
+   "SWYFT #25 Sprockets",
+   "14 Tooth Hex",
+   "swyft"
+  ],
+  "kind": "sprocket",
+  "why": "Similar, check fit; chain and teeth read, hex size and hub unstated."
+ },
+ {
+  "item": [
+   "SWYFT #25 Sprockets",
+   "11 Tooth Hex",
+   "swyft"
+  ],
+  "kind": "sprocket",
+  "why": "Similar, check fit; hex size and hub unstated."
+ },
+ {
+  "item": [
+   "SWYFT #25 Sprockets",
+   "18 Tooth Hex",
+   "swyft"
+  ],
+  "kind": "sprocket",
+  "why": "Similar, check fit; hex size and hub unstated."
+ },
+ {
+  "item": [
+   "42 Tooth 5 mm HTD 15 mm Wide Bearing Bore Pulley",
+   "",
+   "andymark"
+  ],
+  "kind": "pulley",
+  "why": "Spec is readable; 42t HTD 5mm 15mm bearing bore."
+ },
+ {
+  "item": [
+   "DUO Metal #25 Sprockets",
+   "15 Tooth Metal #25 Sprocket",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "DUO Plastic #25 Sprockets",
+   "10 Tooth Plastic #25 Sprocket - 4 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "GT2 3mm Pitch Pulleys",
+   "36 Tooth GT2 3mm Pitch Pulley & Insert Set - 2 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "550 Motor Pinions",
+   "32DP 550 Motor Pinion Gear - 12 Tooth - 2 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "48 Tooth HTD Pulley - Bearing / Hub Bore",
+   "",
+   "ttb"
+  ],
+  "kind": "pulley",
+  "why": "Spec is readable; 48t HTD bearing/hub bore."
+ },
+ {
+  "item": [
+   "GT2 3mm Pitch Belts",
+   "55 Tooth GT2 3mm Pitch Belt",
+   "rev"
+  ],
+  "kind": "belt",
+  "why": "REV GT2 3mm belts are 9mm wide."
+ },
+ {
+  "item": [
+   "WCP Swerve X2 Colson Wheel (4\" OD x 2\" WD)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent; a module-specific wheel, never bare Colson stock."
+ },
+ {
+  "item": [
+   "ION Grip Wheels",
+   "2in - 1/2in Hex - Soft - Grip Wheel - 4 Pack",
+   "rev"
+  ],
+  "kind": "flex wheel",
+  "why": "Read grip wheels as flex wheels; Soft is 30A."
+ },
+ {
+  "item": [
+   "ION Grip Wheels",
+   "2in - MAXSpline - Hard - Grip Wheel - 4 Pack",
+   "rev"
+  ],
+  "kind": "flex wheel",
+  "why": "Read grip wheels as flex wheels; Hard is 60A."
+ },
+ {
+  "item": [
+   "ION Round Belt System",
+   "Polyurethane Round Belt - 6mm - Solid Core - 50ft",
+   "rev"
+  ],
+  "kind": "round belt",
+  "why": "The 6mm round belt."
+ },
+ {
+  "item": [
+   "ION Round Belt System",
+   "6mm Round Belt Pulley - 1/2in Hex - 2in OD - 2 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "No 6mm round-belt pulley at another store."
+ },
+ {
+  "item": [
+   "3\" Swerve Aluminum Billet Wheel for MAXSwerve",
+   "",
+   "ttb"
+  ],
+  "kind": "maxswerve wheel",
+  "why": "Swaps for REV's MAXSwerve wheel."
+ },
+ {
+  "item": [
+   "3in MAXSwerve Wheel - Aluminum",
+   "",
+   "rev"
+  ],
+  "kind": "maxswerve wheel",
+  "why": "TTB's billet wheel swaps for it."
+ },
+ {
+  "item": [
+   "2 Inch Thrifty Squish Wheels",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "flex wheel",
+  "why": "Squish wheels are compliant-style wheels."
+ },
+ {
+  "item": [
+   "3 Inch Thrifty Squish Wheels",
+   "4-pack",
+   "ttb"
+  ],
+  "kind": "flex wheel",
+  "why": "Squish wheels are compliant-style wheels."
+ },
+ {
+  "item": [
+   "Custom Colored 35A Durometer Compliant Wheels",
+   "Red / 4 in",
+   "andymark"
+  ],
+  "kind": "flex wheel",
+  "why": "The standard 35A 1/2\" hex compliant wheel in another colour."
+ },
+ {
+  "item": [
+   "Custom Colored 35A Durometer Stealth Wheels",
+   "Red / 3 inch",
+   "andymark"
+  ],
+  "kind": "flex wheel",
+  "why": "The standard 35A 1/2\" hex stealth wheel in another colour."
+ },
+ {
+  "item": [
+   "Stealth and Sushi Wheels",
+   "1/2 in Hex / 4 inch / 80A",
+   "andymark"
+  ],
+  "kind": "flex wheel",
+  "why": "Stealth wheels swap with compliant wheels as similar."
+ },
+ {
+  "item": [
+   "Molded 100mm Mecanum Wheels for FTC",
+   "2 Left & 2 Right Wheels (Full Drive Train)",
+   "ttb"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent; a full set."
+ },
+ {
+  "item": [
+   "0.5 in. Hex Aluminum Spacer Stock",
+   "Silver / 36 inch",
+   "andymark"
+  ],
+  "kind": "hex tube",
+  "why": "Hex 0.5, aluminum, len 36; OD not stated."
+ },
+ {
+  "item": [
+   ".75\" OD x .500\" Hex ID Aluminum Round Tube Stock (36\")",
+   "",
+   "wcp"
+  ],
+  "kind": "hex tube"
+ },
+ {
+  "item": [
+   "Vibra-TITE ThreadLocker VC-3 ThreadMate, Tube (5 mL)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Vibra-TITE and Loctite are different; stays null, so it never matches Loctite threadlockers."
+ },
+ {
+  "item": [
+   "3/8in Nut Strips",
+   "3/8in Nut Strip - 3 Pos - 2 Pack",
+   "rev"
+  ],
+  "kind": "nut strip",
+  "why": "Size 0.375x0.375; len unknown. REV's page gives #10-32; the position count is read as count."
+ },
+ {
+  "item": [
+   "WCP Nut Strips",
+   "",
+   "ctre"
+  ],
+  "kind": "nut strip",
+  "why": "Side effect of all-optional hard specs: kind only, no attributes."
+ },
+ {
+  "item": [
+   "15T Spline Shaft - 480mm",
+   "",
+   "rev"
+  ],
+  "kind": "spline shaft",
+  "why": "15T spline is SplineXS; len 18.898 in (480mm)."
+ },
+ {
+  "item": [
+   "#10-32 Ball Joint Rod Ends",
+   "#10-32 Ball Joint Rod End - Left-hand Threaded - 2 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "No equivalent; stays unparsed."
+ },
+ {
+  "item": [
+   "#10-32 Ball Joint Rod Ends",
+   "#10-32 Ball Joint Rod End - Right-hand Threaded - 2 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "No equivalent; stays unparsed."
+ },
+ {
+  "item": [
+   "Shaft Collars",
+   "Shaft Collars - 10 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Bore not written; no equivalent listing found."
+ },
+ {
+  "item": [
+   "Shaft Collars",
+   "Slim Shaft Collar - 10 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Bore not written; no equivalent listing found."
+ },
+ {
+  "item": [
+   "22 Inch Rounded Hex Steel Shaft",
+   "",
+   "ttb"
+  ],
+  "kind": "hex shaft",
+  "why": "Hex 0.5, rounded y, len 22, material steel."
+ },
+ {
+  "item": [
+   "MAXTube - 2x1",
+   "MAXTube - 2x1 - Light - 47in",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Wall not readable; no equivalent."
+ },
+ {
+  "item": [
+   "MAXTube - 2x1",
+   "MAXTube - 2x1 - 47in",
+   "rev"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "Tube Plugs",
+   "1x1 in. / 0.063 in.",
+   "andymark"
+  ],
+  "kind": "tube plug",
+  "why": "Size 1x1, wall 0.063, make andymark (soft)."
+ },
+ {
+  "item": [
+   "SWYFT Axles",
+   "1/2\" Hex | 36\" Length / AL6061",
+   "swyft"
+  ],
+  "kind": "hex shaft",
+  "why": "Plain 1/2\" hex, 36in, aluminum 6061."
+ },
+ {
+  "item": [
+   "Rounded UltraHex Shaft - 36in Long",
+   "",
+   "rev"
+  ],
+  "kind": "hex shaft",
+  "why": "UltraHex is its own hollow hex shaft model."
+ },
+ {
+  "item": [
+   "#4-40 x 3/4\" BHCS (IP8, Kraken Terminal Cover) (25-Pack)",
+   "",
+   "wcp"
+  ],
+  "kind": "screw",
+  "why": "4-40 x 0.75 bhcs, drive ip8."
+ },
+ {
+  "item": [
+   "SWYFT Shaft Collars",
+   "1/2\" Hex Ultra Light Clamping Shaft Collar (10 Pack)",
+   "swyft"
+  ],
+  "kind": "shaft collar",
+  "why": "Collar=narrow."
+ },
+ {
+  "item": [
+   "15t SplineXS to 1/2\" Hex Adapter",
+   "4-pack",
+   "ttb"
+  ],
+  "kind": "shaft adapter",
+  "why": "Reach=1, rounded=y (TTB adapter fact)."
+ },
+ {
+  "item": [
+   "8mm to 1/2\" Hex Adapter",
+   "4-pack",
+   "ttb"
+  ],
+  "kind": "shaft adapter",
+  "why": "From mm8, to hex0.5, reach 1, rounded y."
+ },
+ {
+  "item": [
+   "3/8 in. Hex Churro Lite",
+   "Silver / 36 in.",
+   "andymark"
+  ],
+  "kind": "hex shaft",
+  "why": "Churro Lite reads as the lite model."
+ },
+ {
+  "item": [
+   "Aluminum 1/2 Inch Hex Bore Split Clamping Collar",
+   "5-pack",
+   "ttb"
+  ],
+  "kind": "shaft collar",
+  "why": "Pieces=2."
+ },
+ {
+  "item": [
+   "Robot Radio V2 (CN Version)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Never suggest the China version."
+ },
+ {
+  "item": [
+   "Robot Radio V2",
+   "",
+   "wcp"
+  ],
+  "kind": "device",
+  "why": "The regular V2 radio is a device."
+ },
+ {
+  "item": [
+   "Grapple Robotics LaserCAN",
+   "LaserCAN + Case",
+   "ttb"
+  ],
+  "kind": "distance sensor",
+  "why": "LaserCAN is a CAN distance sensor."
+ },
+ {
+  "item": [
+   "Grapple Robotics LaserCAN",
+   "Pre-wired LaserCAN + Case",
+   "ttb"
+  ],
+  "kind": "distance sensor",
+  "why": "LaserCAN is a CAN distance sensor."
+ },
+ {
+  "item": [
+   "CANrange®- CAN-enabled Distance Sensor",
+   "",
+   "ctre"
+  ],
+  "kind": "distance sensor",
+  "why": "CANrange is a CAN distance sensor."
+ },
+ {
+  "item": [
+   "CTR CANrange",
+   "",
+   "wcp"
+  ],
+  "kind": "distance sensor",
+  "why": "CANrange is a CAN distance sensor."
+ },
+ {
+  "item": [
+   "2-Pack Molex® SL™ CANrange Cables w/ 3-Pin Connector.",
+   "",
+   "ctre"
+  ],
+  "kind": null,
+  "why": "A cable is not a sensor."
+ },
+ {
+  "item": [
+   "CANcoder Magnetic Encoder",
+   "Wires Only",
+   "andymark"
+  ],
+  "kind": "can power cable kit",
+  "why": "Equivalent to CTRE's CAN Bus Power & Cable Kit."
+ },
+ {
+  "item": [
+   "CAN Bus Power & Cable Kit",
+   "",
+   "ctre"
+  ],
+  "kind": "can power cable kit",
+  "why": "Equivalent to AndyMark's CANcoder Wires Only."
+ },
+ {
+  "item": [
+   "CAN Bus & Power Cable Kit, 3-pin Molex® SL™, 12\"",
+   "",
+   "ctre"
+  ],
+  "kind": null,
+  "why": "The Molex kit is a different cable set."
+ },
+ {
+  "item": [
+   "Resistive Grounding Strap",
+   "",
+   "andymark"
+  ],
+  "kind": "grounding strap",
+  "why": "Same part as REV's strap and SWYFT's grounding cable."
+ },
+ {
+  "item": [
+   "XT30 Power Distribution Block",
+   "",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Matched by the identical name at REV, not by spec."
+ },
+ {
+  "item": [
+   "Vivid-Hosting VH-113 Access Point",
+   "",
+   "ctre"
+  ],
+  "kind": null,
+  "why": "Matched by the SKU twin, not by spec."
+ },
+ {
+  "item": [
+   "100mm Stroke Linear Servo Actuator (35:1)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "No partner listing in the catalog."
+ },
+ {
+  "item": [
+   "Kraken X60 Powered by TalonFX PowerPole Adapter Board",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Matched by the SKU/name twin."
+ },
+ {
+  "item": [
+   "VH-109 Robot Radio v1.5 Upgrade",
+   "",
+   "wcp"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "Through Bore Encoder V2",
+   "",
+   "rev"
+  ],
+  "kind": "cancoder",
+  "why": "The WCP ThroughBore is an alternative, the regular CANcoder similar."
+ },
+ {
+  "item": [
+   "Through Bore Encoder V1",
+   "",
+   "rev"
+  ],
+  "kind": "cancoder"
+ },
+ {
+  "item": [
+   "WCP ThroughBore Powered by CANcoder (1/2\" Hex)",
+   "",
+   "wcp"
+  ],
+  "kind": "cancoder",
+  "why": "An alternative to the REV Through Bore Encoder."
+ },
+ {
+  "item": [
+   "WCP ThroughBore Encoder Powered by CANcoder®- Compact Rotary Sensor",
+   "",
+   "ctre"
+  ],
+  "kind": "cancoder",
+  "why": "CTRE resale of the WCP ThroughBore."
+ },
+ {
+  "item": [
+   "WCP Swerve X2 ThroughBore Encoder Shaft",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "A shaft, not an encoder."
+ },
+ {
+  "item": [
+   "Thrifty Through Bore CAN Encoder",
+   "",
+   "ttb"
+  ],
+  "kind": "cancoder",
+  "why": "CAN through-bore encoder."
+ },
+ {
+  "item": [
+   "XT30 Connectors - 5 pairs",
+   "",
+   "rev"
+  ],
+  "kind": null,
+  "why": "No matching listing in the catalog yet."
+ },
+ {
+  "item": [
+   "REV NEO 550 Brushless Motor",
+   "12 Tooth 32 DP",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Motor plus pinion is never an alternative."
+ },
+ {
+  "item": [
+   "REV NEO 550 Brushless Motor",
+   "16 Tooth For 57 Sport",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Motor plus pinion is never an alternative."
+ },
+ {
+  "item": [
+   "Power Cable, offset Black/Red, custom lengths up to 36 in.",
+   "6 AWG PVC Jacket With SB50 / 18 in. / 11 in.",
+   "andymark"
+  ],
+  "kind": "battery cable",
+  "why": "Similar (not the same) to battery cables."
+ },
+ {
+  "item": [
+   "Power Cable, offset Black/Red, custom lengths up to 36 in.",
+   "6 AWG Flex EPDM Jacket With SB50 / 12 in. / 5 in.",
+   "andymark"
+  ],
+  "kind": "battery cable",
+  "why": "Similar (not the same) to battery cables."
+ },
+ {
+  "item": [
+   "Power Cable, offset Black/Red, custom lengths up to 36 in.",
+   "4 AWG Flex EPDM Jacket  With SB120 / 12 in. / 5 in.",
+   "andymark"
+  ],
+  "kind": "battery cable",
+  "why": "Similar (not the same) to battery cables."
+ },
+ {
+  "item": [
+   "SRX Magnetic Encoder Mounting Hardware Kit",
+   "",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "Encoder Hardware Kit",
+   "",
+   "ctre"
+  ],
+  "kind": null,
+  "why": "Nothing equivalent."
+ },
+ {
+  "item": [
+   "Interstate SLA1116 Battery (2-Pack): High-Performance Sealed Lead Acid",
+   "",
+   "ctre"
+  ],
+  "kind": "sla battery",
+  "why": "Similar (not the same) to the MK ES17-12 2-packs."
+ },
+ {
+  "item": [
+   "MK ES17-12 12V SLA Battery (Set of 2)",
+   "",
+   "andymark"
+  ],
+  "kind": "sla battery",
+  "why": "SLA battery 2-pack."
+ },
+ {
+  "item": [
+   "MK ES17-12 Battery (2-Pack)",
+   "",
+   "wcp"
+  ],
+  "kind": "sla battery",
+  "why": "SLA battery 2-pack."
+ },
+ {
+  "item": [
+   "MK Battery ES17-12 - 2 Pack",
+   "",
+   "rev"
+  ],
+  "kind": "sla battery",
+  "why": "SLA battery 2-pack."
+ },
+ {
+  "item": [
+   "SWYFT Grounding Cable",
+   "FREE",
+   "swyft"
+  ],
+  "kind": "grounding strap",
+  "why": "Same part as the resistive grounding strap."
+ },
+ {
+  "item": [
+   "SWYFT Grounding Cable",
+   "PAID",
+   "swyft"
+  ],
+  "kind": "grounding strap",
+  "why": "Same part as the resistive grounding strap."
+ },
+ {
+  "item": [
+   "Resistive Grounding Strap",
+   "",
+   "rev"
+  ],
+  "kind": "grounding strap",
+  "why": "Same part as SWYFT's grounding cable."
+ },
+ {
+  "item": [
+   "Anderson Powerpole Crimper by IWISS",
+   "",
+   "ctre"
+  ],
+  "kind": "crimper",
+  "why": "The same IWISS Powerpole crimper as WCP's."
+ },
+ {
+  "item": [
+   "PWM Cables",
+   "36in PWM Cable - 4 Pack",
+   "rev"
+  ],
+  "kind": "pwm cable",
+  "why": "Same part as AndyMark's 36 in. extension."
+ },
+ {
+  "item": [
+   "Red Black Bonded Wire",
+   "25 feet / 22 AWG",
+   "andymark"
+  ],
+  "kind": "wire",
+  "why": "A 2-conductor red/black pair."
+ },
+ {
+  "item": [
+   "22AWG Bonded PWM wire Black/Red/White 10ft",
+   "",
+   "andymark"
+  ],
+  "kind": "wire",
+  "why": "A 3-conductor PWM wire."
+ },
+ {
+  "item": [
+   "FRC Battery Charger",
+   "3 Bank / SB50 Connectors",
+   "andymark"
+  ],
+  "kind": "battery charger",
+  "why": "The NOCO GEN5X3."
+ },
+ {
+  "item": [
+   "WAGO 221-2401 Inline Splicing Connectors (50 Pack)",
+   "",
+   "wcp"
+  ],
+  "kind": "lever nut",
+  "why": "The 12 AWG WAGO inline splice."
+ },
+ {
+  "item": [
+   "0.236 in. OD x 0.098 in. Long Cylinder Magnet",
+   "",
+   "andymark"
+  ],
+  "kind": "magnet",
+  "why": "AndyMark's diametric hex-bore encoder magnet."
+ },
+ {
+  "item": [
+   "0.5 in. Wide 30 in. Long Constant Force Spring",
+   "",
+   "andymark"
+  ],
+  "kind": "constant force spring",
+  "why": "Wide 0.5 only."
+ },
+ {
+  "item": [
+   "0.625 in. Wide 30 in. Long Constant Force Spring",
+   "",
+   "andymark"
+  ],
+  "kind": "constant force spring",
+  "why": "Wide 0.625 only."
+ },
+ {
+  "item": [
+   "Wheel, Billet, 4\"OD x 1.5\"W (MK4/4c/4i/4n)",
+   "Include Quick-Change Kit",
+   "sds"
+  ],
+  "kind": "sds part",
+  "why": "Family 4/4c/4i/4n, part 'billet wheel', adds qc."
+ },
+ {
+  "item": [
+   "SDS Colson Wheel",
+   "Wheel with Bevel Gear",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Family 4/4c/4i/4n (fact), part 'colson wheel', adds qc."
+ },
+ {
+  "item": [
+   "SDS Gear Ratio Kits",
+   "L1",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Family 3/4/4i/4n, part 'gearset kit', ratio l1."
+ },
+ {
+  "item": [
+   "SDS Wheel Mount A",
+   "",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Family 1/2/3/4/4c/4i/4n, part 'a mount wheel'."
+ },
+ {
+  "item": [
+   "SDS Wheel Mount B",
+   "",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Family 4/4c/4i/4n, part 'b mount wheel'."
+ },
+ {
+  "item": [
+   "SDS MK4/4i Billet Wheel",
+   "Billet Wheel + Bevel Gear",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Adds qc. It no longer drops to null for the ' + '."
+ },
+ {
+  "item": [
+   "WCP Swerve X2S – High-Performance Swerve Drive Module for Robotics",
+   "X2",
+   "ctre"
+  ],
+  "kind": "swerve drivetrain",
+  "why": "Xmodel x2s, gearing x2, bundle n."
+ },
+ {
+  "item": [
+   "WCP Swerve X2St – High-Performance Swerve Drive Module for Robotics",
+   "X2",
+   "ctre"
+  ],
+  "kind": "swerve drivetrain"
+ },
+ {
+  "item": [
+   "Swerve X2S Drivetrain Bundle (X2 Ratio)",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve drivetrain",
+  "why": "Xmodel x2s, gearing x2, bundle y."
+ },
+ {
+  "item": [
+   "CTR Phoenix Pro CANivore License",
+   "",
+   "wcp"
+  ],
+  "kind": "phoenix pro license",
+  "why": "License canivore."
+ },
+ {
+  "item": [
+   "CTR Phoenix Pro Season Pass",
+   "",
+   "wcp"
+  ],
+  "kind": "phoenix pro license"
+ },
+ {
+  "item": [
+   "Phoenix Pro- Advanced Robotics & Automation Software",
+   "2026 / (FRC) CANivore Bus x2",
+   "ctre"
+  ],
+  "kind": "phoenix pro license",
+  "why": "License canivore, year 2026."
+ },
+ {
+  "item": [
+   "Solid Foam Bumper Extrusion",
+   "",
+   "andymark"
+  ],
+  "kind": "bumper foam",
+  "why": "No stated edge, density or size."
+ },
+ {
+  "item": [
+   "WCP Constant Force Springs",
+   "0.50\" 4 lbs",
+   "ctre"
+  ],
+  "kind": "constant force spring",
+  "why": "Lbs 4, wide 0.5, travel unknown."
+ },
+ {
+  "item": [
+   "WCP Constant Force Springs",
+   "0.75\" 6 lbs",
+   "ctre"
+  ],
+  "kind": "constant force spring",
+  "why": "Lbs 6, wide 0.75."
+ },
+ {
+  "item": [
+   "WCP Constant Force Springs",
+   "1\" 8 lbs",
+   "ctre"
+  ],
+  "kind": "constant force spring",
+  "why": "Lbs 8, wide 1."
+ },
+ {
+  "item": [
+   "WCP Swerve X Module (Flipped)- Please see WCP Swerve X2 for the latest version",
+   "Corner Mount / X1",
+   "ctre"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "50mm Stroke Linear Servo Actuator (35:1)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "No equivalent listing in the catalog yet."
+ },
+ {
+  "item": [
+   "50mm Stroke Linear Servo Actuator (150:1)",
+   "",
+   "wcp"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "50mm Stroke Linear Servo Actuator (63:1)",
+   "",
+   "wcp"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "SMC SS5Y3-41-04-N7T 4 Station Base Mount",
+   "",
+   "wcp"
+  ],
+  "kind": "smc part",
+  "why": "Smc ss5y3-41-04-n7t."
+ },
+ {
+  "item": [
+   "SMC SY3000-26-9A Blank Station Kit",
+   "",
+   "wcp"
+  ],
+  "kind": "smc part",
+  "why": "Smc sy3000-26-9a."
+ },
+ {
+  "item": [
+   "SMC SY100-30-4A-10 Connector w/ 1M Cable (2-pack)",
+   "",
+   "wcp"
+  ],
+  "kind": "smc part",
+  "why": "Smc sy100-30-4a-10."
+ },
+ {
+  "item": [
+   "SMC SY3140-6LZ Single Solenoid Valve (use with Base Mount)",
+   "",
+   "wcp"
+  ],
+  "kind": "solenoid valve"
+ },
+ {
+  "item": [
+   "47 in. x 24 in. Aluminum Sheets",
+   "0.125 in.",
+   "andymark"
+  ],
+  "kind": "sheet",
+  "why": "Thick 0.125, aluminum, area 48x24, alloy 6061"
+ },
+ {
+  "item": [
+   "47 in. x 24 in. Aluminum Sheets",
+   "0.250 in.",
+   "andymark"
+  ],
+  "kind": "sheet",
+  "why": "Thick 0.25, aluminum, area 48x24, alloy 6061"
+ },
+ {
+  "item": [
+   "SDS MK4i / MK4n Bottom Plate",
+   "",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Family 4i/4n, part bottom plate, thread 10-32"
+ },
+ {
+  "item": [
+   "Plate, Bottom (MK4c/4i/4n)",
+   "10-32",
+   "sds"
+  ],
+  "kind": "sds part",
+  "why": "Thread 10-32, option dropped because it equals the thread"
+ },
+ {
+  "item": [
+   "SDS Compatible MK4 Motor Riser Kit",
+   "Kraken X60",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Copy y (third-party compatible part)"
+ },
+ {
+  "item": [
+   "SDS MK4i Spacer & Shaft Kit V3",
+   "0.25 in. Magnet",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Shaft magnet, rev 3, no option left"
+ },
+ {
+  "item": [
+   "SDS MK4i Spacer & Shaft Kit V3",
+   "0.500 in Hex",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Shaft hex"
+ },
+ {
+  "item": [
+   "Kit, Spacer & Shaft (MK4i/4n)",
+   "V3",
+   "sds"
+  ],
+  "kind": "sds part",
+  "why": "Shaft magnet, rev 3, no option left"
+ },
+ {
+  "item": [
+   "SWYFT Ascend Individual Components",
+   "Rope - 3mm Diameter - 10M Length",
+   "swyft"
+  ],
+  "kind": "rope",
+  "why": "Dia 3mm, fibre unknown."
+ },
+ {
+  "item": [
+   "SWYFT Ascend Individual Components",
+   "Rope Clamp Block",
+   "swyft"
+  ],
+  "kind": null,
+  "why": "Not rope; no diameter."
+ },
+ {
+  "item": [
+   "10-32 Brass Flanged Screw-to-Expand Inserts for Plastic",
+   "25-pack",
+   "ttb"
+  ],
+  "kind": "threaded insert",
+  "why": "Insert=backside, make ttb."
+ },
+ {
+  "item": [
+   "1/4\" NPT to 1/8\" NPT, Aluminum Reducing Adapter",
+   "",
+   "wcp"
+  ],
+  "kind": "pipe fitting",
+  "why": "Form nipple, npt 1/4x1/8, gender unknown."
+ },
+ {
+  "item": [
+   "DUO Grip Wheels",
+   "1in - 5mm Hex Bore - Medium - Grip Wheel - 4 Pack",
+   "rev"
+  ],
+  "kind": "flex wheel",
+  "why": "Duro 40: REV's DUO hardness table gives Medium = Gray 40A (not the ION 45A)."
+ },
+ {
+  "item": [
+   "DUO Compliant Wheels",
+   "2in - 5mm Hex Bore - Medium - Compliant Wheel - 4 Pack",
+   "rev"
+  ],
+  "kind": "flex wheel",
+  "why": "Duro 40: REV's DUO hardness table gives Medium = Gray 40A."
+ },
+ {
+  "item": [
+   "DUO Grip Wheels",
+   "1in - 5mm Hex Bore - Soft - Grip Wheel - 4 Pack",
+   "rev"
+  ],
+  "kind": "flex wheel",
+  "why": "Duro 30: REV DUO Soft = Light Gray 30A."
+ },
+ {
+  "item": [
+   "MAXTube Endcaps",
+   "MAXTube Endcap - 2x1 Light",
+   "rev"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "MAXTube Endcaps",
+   "MAXTube Endcap - 2x1",
+   "rev"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "MAXTube Endcaps",
+   "MAXTube Endcap - 1x1",
+   "rev"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "MAXTube Endcaps",
+   "MAXTube Endcap - 2x1 - 1/8in Wall",
+   "rev"
+  ],
+  "kind": "tube plug"
+ },
+ {
+  "item": [
+   "3/8 in. Hex Churro Lite",
+   "Blue / 36 in.",
+   "andymark"
+  ],
+  "kind": "hex shaft",
+  "why": "Same hard attributes as Silver (hex 0.375, len 36, lite) plus a soft colour blue."
+ },
+ {
+  "item": [
+   "12t Steel Double Hub Sprocket (#35 Steel, 1/2\" Hex Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "sprocket",
+  "why": "Old '#35 Steel' double hub: the legacy marker is a hard spec, so it never matches the newer '#35 Chain' sprockets."
+ },
+ {
+  "item": [
+   "15t Steel Double Hub Sprocket (#35 Steel, 1/2\" Hex Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "sprocket",
+  "why": "Old '#35 Steel' double hub: the legacy marker is a hard spec, so it never matches the newer '#35 Chain' sprockets."
+ },
+ {
+  "item": [
+   "0.875 In. ID 1.125 In. OD 1.25 in. Long Bushing",
+   "",
+   "andymark"
+  ],
+  "kind": "bushing",
+  "why": "0.875 ID x 1.125 OD plain bushing, 1.25 in long."
+ },
+ {
+  "item": [
+   "0.875 in. ID 1.125 in. OD 0.750 in. Long Bushing",
+   "",
+   "andymark"
+  ],
+  "kind": "bushing",
+  "why": "0.875 ID x 1.125 OD plain bushing, 0.75 in long."
+ },
+ {
+  "item": [
+   "3 mm ID 12 mm OD Pulley Bearing",
+   "",
+   "andymark"
+  ],
+  "kind": "pulley bearing",
+  "why": "3 x 12 x 4 mm V-groove pulley bearing (AndyMark page)."
+ },
+ {
+  "item": [
+   "Small Pulley Bearings - 10 Pack",
+   "",
+   "rev"
+  ],
+  "kind": "pulley bearing",
+  "why": "V-groove pulley bearing (REV page); the listing gives no size, so its size stays unknown."
+ },
+ {
+  "item": [
+   "Robits Hex Shafts",
+   "12 in.",
+   "andymark"
+  ],
+  "kind": "hex shaft",
+  "why": "AndyMark page: 3/8 hex, steel."
+ },
+ {
+  "item": [
+   "Robits Hex Shafts",
+   "2 in.",
+   "andymark"
+  ],
+  "kind": "hex shaft",
+  "why": "Same product, 2 in. variant."
+ },
+ {
+  "item": [
+   "Small Aluminum 8mm Clamping Shaft Collar",
+   "",
+   "ttb"
+  ],
+  "kind": "shaft collar",
+  "why": "TTB page: fits 7mm hex (8mm rounded hex) or 15T SplineXS."
+ },
+ {
+  "item": [
+   "Aluminum 8mm Clamping Shaft Collar + M4 Hub",
+   "",
+   "ttb"
+  ],
+  "kind": null,
+  "why": "A collar with a built-in M4 hub has no equivalent."
+ },
+ {
+  "item": [
+   "Molded Glass Filled Nylon Clamping Collars",
+   "12-pack",
+   "ttb"
+  ],
+  "kind": "shaft collar",
+  "why": "TTB page: 1/2\" hex bore clamping collar."
+ },
+ {
+  "item": [
+   "SWYFT Shaft Collars",
+   "1/2\" Hex High Strength Clamping Hub (10 Pack)",
+   "swyft"
+  ],
+  "kind": null,
+  "why": "A two-piece hub with tapped holes, not a collar; no matching hub elsewhere."
+ },
+ {
+  "item": [
+   "Tube Connecting Nut for 5/8\" ID Tube",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "tube nut",
+  "why": "TTB page: a 1/4-20 nut for a 5/8\" ID tube."
+ },
+ {
+  "item": [
+   "Tube Connecting Nut for 3/4\" ID Tube",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "tube nut",
+  "why": "TTB page: a 1/4-20 nut for a 3/4\" ID tube."
+ },
+ {
+  "item": [
+   "Bore Inserts for 3D Printed Parts",
+   "1/2 in. Hex",
+   "andymark"
+  ],
+  "kind": "print insert",
+  "why": "Aluminum 1/2\" hex bore insert pressed into a 3D print."
+ },
+ {
+  "item": [
+   "Bore Inserts for 3D Printed Parts",
+   "Kraken Spline",
+   "andymark"
+  ],
+  "kind": "print insert",
+  "why": "Kraken (SplineXS) bore insert for 3D prints."
+ },
+ {
+  "item": [
+   "Aluminum Insert for 3D Printed Parts",
+   "5-pack",
+   "ttb"
+  ],
+  "kind": "print insert",
+  "why": "TTB page: a 1/2\" hex insert for 3D printed parts."
+ },
+ {
+  "item": [
+   "Spline XS 3D Print Insert (5-Pack)",
+   "",
+   "ttb"
+  ],
+  "kind": "print insert",
+  "why": "SplineXS bore insert for 3D prints."
+ },
+ {
+  "item": [
+   "Aluminum 7mm Hex 3D Print Insert",
+   "",
+   "ttb"
+  ],
+  "kind": "print insert",
+  "why": "7mm hex bore insert for 3D prints."
+ },
+ {
+  "item": [
+   "1/2\" Hex to 3D Print Adapter (1/4\" WD) (5-Pack)",
+   "",
+   "wcp"
+  ],
+  "kind": "print insert",
+  "why": "WCP's 3D-print adapter is the same kind of part as the AndyMark and TTB inserts."
+ },
+ {
+  "item": [
+   "Axle Adapters",
+   "7mm Hex to 3D Print / 20DP Gear | Pack of 5",
+   "swyft"
+  ],
+  "kind": "print insert",
+  "why": "SWYFT's 3D-print adapter is the same kind of part."
+ },
+ {
+  "item": [
+   "JST PH 6-pin Connection Board",
+   "",
+   "andymark"
+  ],
+  "kind": "jst joiner",
+  "why": "Board that joins two JST PH 6-pin cables."
+ },
+ {
+  "item": [
+   "JST Joiner Boards",
+   "JST VH 2-pin Joiner Board - 4 Pack",
+   "rev"
+  ],
+  "kind": "jst joiner",
+  "why": "Board that joins two JST VH 2-pin cables."
+ },
+ {
+  "item": [
+   "JST Connector Boards",
+   "NI roboRIO JST Board",
+   "swyft"
+  ],
+  "kind": null,
+  "why": "A device-specific board, not a cable joiner."
+ },
+ {
+  "item": [
+   "45t Steel Bevel Gear (1.5 Module, Round Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "bevel gear",
+  "why": "45t, 1.5 module, steel; bore unknown ('Round Bore' has no size)."
+ },
+ {
+  "item": [
+   "45t Aluminum Bevel Gear (1.5 Module, Round Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "bevel gear",
+  "why": "Aluminum twin of WCP-0233; bore unknown."
+ },
+ {
+  "item": [
+   "45t Steel Bevel Gear (1.25 Module, Round Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "bevel gear",
+  "why": "45t, 1.25 module; bore unknown."
+ },
+ {
+  "item": [
+   "30 Tooth 1.25 Module 6 mm D Bore Steel Bevel Gear",
+   "",
+   "andymark"
+  ],
+  "kind": "bevel gear",
+  "why": "30t, 1.25 module; the D bore is not read."
+ },
+ {
+  "item": [
+   "15t / 45t Bevel Gear Pair Set - 1.25 module",
+   "",
+   "ttb"
+  ],
+  "kind": null,
+  "why": "A set stays unread ('set' is in the bevel off list)."
+ },
+ {
+  "item": [
+   "12 DP Steel Bevel Gear Bundle (1/2\" Hex Bore, 1:1, 2:1 & 3:1)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "The bundle stays unread: its name gives no tooth count."
+ },
+ {
+  "item": [
+   "WCP 20DP Pocketed Aluminum Spur Gears – Lightweight Motor Gears",
+   "40t",
+   "ctre"
+  ],
+  "kind": "gear",
+  "why": "40t 20 DP pocketed aluminum; 1/2\" hex from its SKUs (WCP-0116...)."
+ },
+ {
+  "item": [
+   "12t Aluminum Spur Gear (20 DP, CIM Motor, Pinion Only)",
+   "",
+   "wcp"
+  ],
+  "kind": null
+ },
+ {
+  "item": [
+   "WCP 15T Steel Bevel – 12 DP, Hex Bore",
+   "",
+   "ctre"
+  ],
+  "kind": "bevel gear",
+  "why": "15t 12 DP steel; 1/2\" hex from CTRE's page."
+ },
+ {
+  "item": [
+   "24t Aluminum Plate Sprocket (#25 Chain, HXL Bore)",
+   "",
+   "wcp"
+  ],
+  "kind": "sprocket",
+  "why": "HXL plate sprocket; a plate's bore is soft."
+ },
+ {
+  "item": [
+   "ION #25 Sprockets",
+   "#25 Plate Sprocket - 48T - MAXSpline",
+   "rev"
+  ],
+  "kind": "sprocket",
+  "why": "REV MAXSpline plate sprocket."
+ },
+ {
+  "item": [
+   "1/2\" Hex Bore Aluminum HTD Pulleys",
+   "9.5mm Wide 24 Tooth 1/2\" Hex",
+   "ttb"
+  ],
+  "kind": "pulley",
+  "why": "24t HTD 5mm 1/2\" hex; the 9.5mm face takes a 9mm belt."
+ },
+ {
+  "item": [
+   "Kraken Spline Bore Aluminum HTD Pulleys",
+   "18.5mm Wide 36 Tooth SplineXS",
+   "ttb"
+  ],
+  "kind": "pulley",
+  "why": "36t HTD 5mm SplineXS; the 18.5mm face takes a 15mm belt."
+ },
+ {
+  "item": [
+   "QTY 10 FT - Black Polyurethane Flat Belt",
+   "",
+   "ttb"
+  ],
+  "kind": "flat belting",
+  "why": "TTB-0090 is 2\" wide, 1/16\" thick (TTB product page); its material is not read."
+ },
+ {
+  "item": [
+   "3 Inch Solid Urethane Wheel - 45A durometer",
+   "",
+   "ttb"
+  ],
+  "kind": "flex wheel",
+  "why": "TTB solid urethane wheel: 1/2\" hex bore from TTB's page."
+ },
+ {
+  "item": [
+   "4\" Solid Urethane Wheel 1/2\" Hex Bore - 60A Durometer",
+   "",
+   "ttb"
+  ],
+  "kind": "flex wheel",
+  "why": "TTB solid urethane wheel, 1.5\" wide from TTB's page."
+ },
+ {
+  "item": [
+   "1 Inch Solid Urethane Wheel - 45A durometer",
+   "10-pack",
+   "ttb"
+  ],
+  "kind": "flex wheel",
+  "why": "TTB solid urethane wheel: 1/2\" hex bore from TTB's page."
+ },
+ {
+  "item": [
+   "2 Inch Solid Urethane Wheel - 60A durometer",
+   "4-pack",
+   "ttb"
+  ],
+  "kind": "flex wheel",
+  "why": "TTB solid urethane wheel: 1/2\" hex bore from TTB's page."
+ },
+ {
+  "item": [
+   "Solid Wheel Bundles",
+   "45A Durometer Bundle",
+   "ttb"
+  ],
+  "kind": null,
+  "why": "A bundle of every size is never an alternative to a single wheel."
+ },
+ {
+  "item": [
+   "ION Traction Wheels",
+   "4in - MAXSpline - Hard - Traction Wheel V2",
+   "rev"
+  ],
+  "kind": "flex wheel",
+  "why": "ION traction wheel: size, MAXSpline, Hard = 60A."
+ },
+ {
+  "item": [
+   "ION Traction Wheels",
+   "2in - MAXSpline - Hard - Traction Wheel - 4 Pack",
+   "rev"
+  ],
+  "kind": "flex wheel",
+  "why": "ION traction wheel: size, MAXSpline, Hard = 60A."
+ },
+ {
+  "item": [
+   "DUO Traction Wheels",
+   "90mm Traction Wheel - 2 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "No equivalent: the only other 90 mm wheel is a different width."
+ },
+ {
+  "item": [
+   "HiGrip Wheels",
+   "6 in. / 60A",
+   "andymark"
+  ],
+  "kind": "drive wheel",
+  "why": "AndyMark hub-mounted drive wheel: size and durometer."
+ },
+ {
+  "item": [
+   "SmoothGrip Wheels",
+   "6 in. / 60A",
+   "andymark"
+  ],
+  "kind": "drive wheel",
+  "why": "AndyMark hub-mounted drive wheel: size, durometer, smooth tread."
+ },
+ {
+  "item": [
+   "Plaction Wheels",
+   "6 in. / Wedgetop",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "A core sold with or without a separate tread strip; no equivalent."
+ },
+ {
+  "item": [
+   "7/8\" ID x 1\" Hex OD Aluminum Roller Sleeve",
+   "",
+   "wcp"
+  ],
+  "kind": "roller sleeve",
+  "why": "Roller sleeve read by ID and hex OD."
+ },
+ {
+  "item": [
+   "7/8\" ID x 1\" Hex OD SLS Roller Sleeve (5-Pack)",
+   "",
+   "wcp"
+  ],
+  "kind": "roller sleeve",
+  "why": "Roller sleeve read by ID and hex OD."
+ },
+ {
+  "item": [
+   "1\" ID x 1-1/16\" Hex OD SLS Roller Sleeve (5-Pack)",
+   "",
+   "wcp"
+  ],
+  "kind": "roller sleeve",
+  "why": "Roller sleeve read by ID and hex OD."
+ },
+ {
+  "item": [
+   "Omni-Roller Sleeve",
+   "",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "No dimensions stated; no equivalent."
+ },
+ {
+  "item": [
+   "Gear, Bevel, 15T, 1530 (MK5)",
+   "",
+   "sds"
+  ],
+  "kind": "sds part",
+  "why": "SDS part with its tooth count."
+ },
+ {
+  "item": [
+   "Gear, Bevel, 30T, 3015 (MK5)",
+   "",
+   "sds"
+  ],
+  "kind": "sds part",
+  "why": "SDS part with its tooth count."
+ },
+ {
+  "item": [
+   "Kit, Conversion, MK5n to MK5i",
+   "Kraken",
+   "sds"
+  ],
+  "kind": "sds part",
+  "why": "A conversion kit's family is its target module."
+ },
+ {
+  "item": [
+   "SDS MK5 Chassis Single Wheel Lift Kit",
+   "",
+   "andymark"
+  ],
+  "kind": "sds part",
+  "why": "Reads as the same part as SDS's chassis lift kit."
+ },
+ {
+  "item": [
+   "SDS Elevator Kit",
+   "No / 2 Stage / 1/8 in",
+   "andymark"
+  ],
+  "kind": "elevator bearing block",
+  "why": "Without extrusion it is a set of SDS blocks with tube plugs (AndyMark's contents)."
+ },
+ {
+  "item": [
+   "SDS Elevator Kit",
+   "Yes / 2 Stage / 1/8 in",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Includes extrusion, screws and standoffs; no equivalent."
+ },
+ {
+  "item": [
+   "Billet Elevator Bearing Block",
+   "1-Stage (4 Bearing Blocks) / 2 x 1 x 1/16 Tube Plugs",
+   "sds"
+  ],
+  "kind": "elevator bearing block",
+  "why": "A stage set is a pack of single blocks."
+ },
+ {
+  "item": [
+   "Thrifty Absolute Magnetic Encoder",
+   "CTRE Mounting (SDS Compatible)",
+   "ttb"
+  ],
+  "kind": "cancoder",
+  "why": "Absolute magnetic encoder with PWM output."
+ },
+ {
+  "item": [
+   "Thrifty Absolute Magnetic Encoder",
+   "WCP Mounting",
+   "ttb"
+  ],
+  "kind": "cancoder",
+  "why": "Absolute magnetic encoder with PWM output."
+ },
+ {
+  "item": [
+   "FIM Swerve X2i Discounted Bundle",
+   "",
+   "ctre"
+  ],
+  "kind": "swerve drivetrain",
+  "why": "X2i bundle; X3/X4 ratio from CTRE's package contents."
+ },
+ {
+  "item": [
+   "FIM Swerve X2i Bundle",
+   "",
+   "wcp"
+  ],
+  "kind": "swerve drivetrain",
+  "why": "The same FIM bundle as CTRE's."
+ },
+ {
+  "item": [
+   "FIM Swerve X2i Spare Module",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "One module plus a ratio set and plate; no other vendor sells this set."
+ },
+ {
+  "item": [
+   "Swerve X2i Drivetrain Bundle (Corner Mount, X3/X4 Ratio)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Only WCP sells it, and mount is not read, so it would match the tube-mount bundle."
+ },
+ {
+  "item": [
+   "EasySwerve Spare Parts",
+   "4in EasySwerve Module - 20DP Gear -MAXSpline -62T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "Teeth, DP and bore stated."
+ },
+ {
+  "item": [
+   "EasySwerve Spare Parts",
+   "4in EasySwerve Module - 20DP Speed Gear - MaxSpline - 36T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "Teeth, DP and bore stated."
+ },
+ {
+  "item": [
+   "EasySwerve Spare Parts",
+   "4in EasySwerve Module - 20DP Speed Gear - 15T Spline - 18T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "Teeth, DP and bore stated."
+ },
+ {
+  "item": [
+   "EasySwerve Spare Parts",
+   "4in EasySwerve Module - 20DP Motor Gear- 8mm keyed - 12T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "Teeth, DP and bore stated; 'motor gear' is a gear, not a motor."
+ },
+ {
+  "item": [
+   "EasySwerve Spare Parts",
+   "4in EasySwerve Module - 20DP Motor Gear- 15T Spline - 12T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "Teeth, DP and bore stated."
+ },
+ {
+  "item": [
+   "EasySwerve Spare Parts",
+   "4in EasySwerve Module - Drive Gear",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Module-specific gear; no teeth or DP stated."
+ },
+ {
+  "item": [
+   "EasySwerve Spare Parts",
+   "4in EasySwerve Module - Azimuth Gear",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Module-specific gear; no teeth or DP stated."
+ },
+ {
+  "item": [
+   "MAXSwerve Spare Parts",
+   "3in MAXSwerve Module - Drive Motor Pinion - 8mm Keyed - Low Speed 12T",
+   "rev"
+  ],
+  "kind": null,
+  "why": "No DP stated, so it cannot match 20DP pinions."
+ },
+ {
+  "item": [
+   "MAXSwerve Spare Parts",
+   "3in MAXSwerve Module - Drive Spur Gear",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Module-specific; no teeth stated."
+ },
+ {
+  "item": [
+   "Tread, 4\"OD x 1.5\"W (MK4/4c/4i/4n)",
+   "",
+   "sds"
+  ],
+  "kind": "mk4 tread",
+  "why": "SDS MK4 bolt-on tread."
+ },
+ {
+  "item": [
+   "SDS Tread 4 in. OD 1.5 in. Wide (MK4/4i)",
+   "",
+   "andymark"
+  ],
+  "kind": "mk4 tread",
+  "why": "AndyMark resale of the SDS MK4 tread."
+ },
+ {
+  "item": [
+   "Tread, 4\"OD x 2.25\"W (MK5)",
+   "",
+   "sds"
+  ],
+  "kind": "sds part",
+  "why": "The MK5 tread is not the MK4 pattern."
+ },
+ {
+  "item": [
+   "NEO Pinions",
+   "20DP NEO Pinion Gear - 8mm Keyed - 12T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "20DP 12T steel pinion with an 8mm keyed bore."
+ },
+ {
+  "item": [
+   "NEO Pinions",
+   "20DP NEO Pinion Gear - 8mm Keyed - 13T",
+   "rev"
+  ],
+  "kind": "gear",
+  "why": "20DP 13T steel pinion, 8mm keyed bore, at a 14t centre distance."
+ },
+ {
+  "item": [
+   "Steel Spur Gear (20 DP, Falcon Motor)",
+   "8T",
+   "ctre"
+  ],
+  "kind": "gear",
+  "why": "8T 20DP Falcon steel pinion; its centre distance is unknown."
+ },
+ {
+  "item": [
+   "WCP 20DP Pocketed Aluminum Spur Gears – Lightweight Motor Gears",
+   "84t",
+   "ctre"
+  ],
+  "kind": "gear",
+  "why": "WCP-0124, a 1/2\" hex bore gear sold as a motor gear."
+ },
+ {
+  "item": [
+   "NeveRest Hex Gearmotors",
+   "3.7 to 1 (~1784 RPM) / 1 in.",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "A gearmotor is not a gear."
+ },
+ {
+  "item": [
+   "550 Motor Pinions",
+   "UltraPlanetary 550 Motor Pinion Gear - 13 Tooth - 2 Pack",
+   "rev"
+  ],
+  "kind": null,
+  "why": "A motor pinion gear is not read as a gear."
+ },
+ {
+  "item": [
+   "Helical 550 Motor Pinion Gear - 12 Tooth - 2 Pack",
+   "",
+   "rev"
+  ],
+  "kind": null,
+  "why": "A unique helical motor pinion stays unread."
+ },
+ {
+  "item": [
+   "Lidar Distance Sensor - AndyMark Standard Sensors",
+   "I2C",
+   "andymark"
+  ],
+  "kind": "distance sensor",
+  "why": "I2C ToF distance sensor."
+ },
+ {
+  "item": [
+   "Lidar Distance Sensor - AndyMark Standard Sensors",
+   "CAN",
+   "andymark"
+  ],
+  "kind": "distance sensor",
+  "why": "CAN ToF distance sensor."
+ },
+ {
+  "item": [
+   "2m Distance Sensor",
+   "",
+   "rev"
+  ],
+  "kind": "distance sensor",
+  "why": "I2C ToF distance sensor."
+ },
+ {
+  "item": [
+   "Color and Proximity Sensor - AndyMark Standard Sensors",
+   "I2C",
+   "andymark"
+  ],
+  "kind": "color sensor",
+  "why": "I2C color and proximity sensor."
+ },
+ {
+  "item": [
+   "Color and Proximity Sensor - AndyMark Standard Sensors",
+   "CAN",
+   "andymark"
+  ],
+  "kind": "color sensor",
+  "why": "CAN color and proximity sensor."
+ },
+ {
+  "item": [
+   "Color Sensor V3",
+   "",
+   "rev"
+  ],
+  "kind": "color sensor",
+  "why": "I2C color sensor, generation 3."
+ },
+ {
+  "item": [
+   "Color Sensor V2",
+   "",
+   "rev"
+  ],
+  "kind": "color sensor",
+  "why": "I2C color sensor, generation 2."
+ },
+ {
+  "item": [
+   "navX3-CAN Robotics Navigation Sensor",
+   "",
+   "andymark"
+  ],
+  "kind": "imu",
+  "why": "CAN IMU."
+ },
+ {
+  "item": [
+   "IMU - AndyMark Standard Sensors",
+   "",
+   "andymark"
+  ],
+  "kind": "imu",
+  "why": "I2C IMU."
+ },
+ {
+  "item": [
+   "9-Axis IMU",
+   "",
+   "rev"
+  ],
+  "kind": "imu",
+  "why": "I2C IMU."
+ },
+ {
+  "item": [
+   "Pigeon® 2.0 IMU",
+   "",
+   "ctre"
+  ],
+  "kind": "imu",
+  "why": "CAN IMU, generation 2."
+ },
+ {
+  "item": [
+   "CTR Pigeon 3.0",
+   "",
+   "wcp"
+  ],
+  "kind": "imu",
+  "why": "CAN IMU, generation 3."
+ },
+ {
+  "item": [
+   "Gadgeteer Pigeon IMU",
+   "",
+   "ctre"
+  ],
+  "kind": null,
+  "why": "The legacy Pigeon 1 has no current equivalent; its successors are other generations."
+ },
+ {
+  "item": [
+   "Magnetic Switch  (Hall Effect Sensor) - AndyMark Standard Sensors",
+   "12C",
+   "andymark"
+  ],
+  "kind": "hall sensor",
+  "why": "Hall-effect magnetic switch."
+ },
+ {
+  "item": [
+   "Magnetic Switch  (Hall Effect Sensor) - AndyMark Standard Sensors",
+   "CAN",
+   "andymark"
+  ],
+  "kind": "hall sensor",
+  "why": "CAN Hall-effect magnetic switch."
+ },
+ {
+  "item": [
+   "Magnetic Limit Switch",
+   "",
+   "rev"
+  ],
+  "kind": "hall sensor",
+  "why": "Digital Hall-effect limit switch."
+ },
+ {
+  "item": [
+   "Hall Effect Sensor",
+   "",
+   "ttb"
+  ],
+  "kind": "hall sensor",
+  "why": "Digital Hall-effect sensor."
+ },
+ {
+  "item": [
+   "Digital Button Sensor - AndyMark Standard Sensors",
+   "",
+   "andymark"
+  ],
+  "kind": "touch sensor",
+  "why": "Digital button sensor."
+ },
+ {
+  "item": [
+   "Touch Sensor",
+   "",
+   "rev"
+  ],
+  "kind": "touch sensor",
+  "why": "Digital touch sensor."
+ },
+ {
+  "item": [
+   "AndyMark Hex Bore Encoder",
+   "Quadrature",
+   "andymark"
+  ],
+  "kind": "cancoder",
+  "why": "Hex-bore absolute and quadrature encoder."
+ },
+ {
+  "item": [
+   "AndyMark Hex Bore Encoder",
+   "CAN",
+   "andymark"
+  ],
+  "kind": "cancoder",
+  "why": "Hex-bore CAN encoder."
+ },
+ {
+  "item": [
+   "Thrifty Nova Motor Controller + Through Bore CAN Encoder Bundle",
+   "",
+   "ttb"
+  ],
+  "kind": null,
+  "why": "A bundle never matches a single part."
+ },
+ {
+  "item": [
+   "ArduCam OV9281 USB Camera",
+   "",
+   "andymark"
+  ],
+  "kind": "usb camera",
+  "why": "OV9281 USB camera."
+ },
+ {
+  "item": [
+   "SWYFT USB Camera",
+   "",
+   "andymark"
+  ],
+  "kind": "usb camera",
+  "why": "OV9281-class USB camera."
+ },
+ {
+  "item": [
+   "SWYFT USB Camera",
+   "SWYFT USB Camera",
+   "swyft"
+  ],
+  "kind": "usb camera",
+  "why": "OV9281-class USB camera."
+ },
+ {
+  "item": [
+   "SWYFT USB Camera",
+   "USB-C Locking to USB-A 2M (6.5ft)",
+   "swyft"
+  ],
+  "kind": "usb cable",
+  "why": "The cable variant is a USB cable, not a camera."
+ },
+ {
+  "item": [
+   "Energizer EN18-12 12V SLA Battery",
+   "",
+   "andymark"
+  ],
+  "kind": "sla battery",
+  "why": "12V SLA FRC battery."
+ },
+ {
+  "item": [
+   "AM Flat Pack Battery",
+   "",
+   "andymark"
+  ],
+  "kind": "ftc battery",
+  "why": "12V 3000mAh XT30 robot battery."
+ },
+ {
+  "item": [
+   "12V Slim Battery",
+   "",
+   "rev"
+  ],
+  "kind": "ftc battery",
+  "why": "12V 3000mAh XT30 robot battery."
+ },
+ {
+  "item": [
+   "12V Slim Battery Accessories",
+   "Battery Charger",
+   "rev"
+  ],
+  "kind": null,
+  "why": "An accessory, not the battery."
+ },
+ {
+  "item": [
+   "Battery Power Cable custom length up to 36 in.",
+   "14 inches",
+   "andymark"
+  ],
+  "kind": "battery cable",
+  "why": "6 gauge SB50 battery cable, 14 in. long."
+ },
+ {
+  "item": [
+   "1\" Wide Buckle Battery Strap",
+   "",
+   "wcp"
+  ],
+  "kind": "battery strap",
+  "why": "Battery hold-down strap."
+ },
+ {
+  "item": [
+   "Vertical Battery Mount Strap",
+   "",
+   "andymark"
+  ],
+  "kind": "battery strap",
+  "why": "Battery hold-down strap."
+ },
+ {
+  "item": [
+   "AM14U Family Vertical Battery Mount Strap Plate",
+   "",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "A mount plate, not a strap."
+ },
+ {
+  "item": [
+   "Ultra Flexible Wire",
+   "Red / 10 AWG",
+   "andymark"
+  ],
+  "kind": "wire",
+  "why": "10 AWG red wire."
+ },
+ {
+  "item": [
+   "6 Gauge Wire - 10 ft length",
+   "Black / Rigid PVC",
+   "andymark"
+  ],
+  "kind": "wire",
+  "why": "6 AWG black PVC-jacketed wire, 10 ft."
+ },
+ {
+  "item": [
+   "SRX Gadgeteer Data Cable",
+   "",
+   "ctre"
+  ],
+  "kind": "ribbon cable",
+  "why": "12 in female 2x5 (10-pin) data cable (CTRE page)."
+ },
+ {
+  "item": [
+   "SRX Gadgeteer Data Cable Kit",
+   "",
+   "ctre"
+  ],
+  "kind": null,
+  "why": "A kit stays unread."
+ },
+ {
+  "item": [
+   "Data Cable Extender (5 Pack)",
+   "",
+   "ctre"
+  ],
+  "kind": null,
+  "why": "An inline coupler sold only by CTRE."
+ },
+ {
+  "item": [
+   "6 Gauge Compression Lug Connector 1/4 Stud Hole BURNDY #: YAZV6CTC14FX",
+   "",
+   "andymark"
+  ],
+  "kind": "ring terminal",
+  "why": "A compression lug with a stud hole is a ring-tongue terminal: 6 AWG, 1/4 in stud."
+ },
+ {
+  "item": [
+   "CAN Connector Board",
+   "",
+   "andymark"
+  ],
+  "kind": "can connector",
+  "why": "A CAN joiner board."
+ },
+ {
+  "item": [
+   "CAN Connector (5 Pack)",
+   "",
+   "ctre"
+  ],
+  "kind": "can connector",
+  "why": "A CAN joiner board; the pack text is stripped."
+ },
+ {
+  "item": [
+   "Ferrule Crimper by IWISS",
+   "",
+   "ctre"
+  ],
+  "kind": "crimper",
+  "why": "A ferrule crimper, 23-10 AWG (CTRE page)."
+ },
+ {
+  "item": [
+   "Lucas Grease Red N Tacky Tub (16oz)",
+   "",
+   "wcp"
+  ],
+  "kind": "red tacky grease",
+  "why": "Red tacky grease; the package size is a soft attribute."
+ },
+ {
+  "item": [
+   "Grease",
+   "",
+   "sds"
+  ],
+  "kind": "red tacky grease",
+  "why": "SDS's page: genuine Lucas Oil Red 'N' Tacky grease packet."
+ },
+ {
+  "item": [
+   "Bambu Lab Lubricant Grease",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Printer lubricant; nothing equivalent elsewhere."
+ },
+ {
+  "item": [
+   "Black CatTongue Gription Tape",
+   "",
+   "andymark"
+  ],
+  "kind": "tape",
+  "why": "AndyMark's page: 2 in wide, 10 ft Cat Tongue roll."
+ },
+ {
+  "item": [
+   "AndyMark Anti-Fog Safety Glasses",
+   "",
+   "andymark"
+  ],
+  "kind": "safety glasses",
+  "why": "Standard-fit anti-fog safety glasses."
+ },
+ {
+  "item": [
+   "Wrap Around AM Safety Glasses",
+   "",
+   "andymark"
+  ],
+  "kind": "safety glasses",
+  "why": "Standard-fit clear safety glasses."
+ },
+ {
+  "item": [
+   "Clear Safety Glasses (AntiFog)",
+   "",
+   "wcp"
+  ],
+  "kind": "safety glasses",
+  "why": "Standard-fit anti-fog safety glasses."
+ },
+ {
+  "item": [
+   "WCP Clear Safety Glasses (Black)",
+   "",
+   "wcp"
+  ],
+  "kind": "safety glasses",
+  "why": "Standard-fit clear safety glasses."
+ },
+ {
+  "item": [
+   "Wrap Around Wide AM Safety Glasses",
+   "",
+   "andymark"
+  ],
+  "kind": "safety glasses",
+  "why": "Wide-fit safety glasses; read so they never match a standard pair."
+ },
+ {
+  "item": [
+   "Allen Wrench Sets",
+   "Metric Ball End XL ColorGuard",
+   "andymark"
+  ],
+  "kind": "hex key set",
+  "why": "Metric ball-end L-key set."
+ },
+ {
+  "item": [
+   "Allen Wrench Sets",
+   "Imperial Ball End XL ColorGuard",
+   "andymark"
+  ],
+  "kind": "hex key set",
+  "why": "Imperial ball-end L-key set, 13 keys (AndyMark photo)."
+ },
+ {
+  "item": [
+   "Allen Wrench Sets",
+   "Ball End Imperial Metric Combo",
+   "andymark"
+  ],
+  "kind": "hex key set",
+  "why": "Metric and imperial combo set; never matches a single-system set."
+ },
+ {
+  "item": [
+   "Allen Wrench Sets",
+   "Fold Up 12 Set Hex",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "A fold-up tool, not an L-key set."
+ },
+ {
+  "item": [
+   "Hex-Plus Multicolour L-key Set (Imperial, 9 Pieces)",
+   "",
+   "wcp"
+  ],
+  "kind": "hex key set",
+  "why": "Imperial 9-piece L-key set."
+ },
+ {
+  "item": [
+   "Allen Wrench Pack",
+   "",
+   "rev"
+  ],
+  "kind": null,
+  "why": "Contents unstated."
+ },
+ {
+  "item": [
+   "Foam Insert L-Key Set (20 Pieces)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "System unstated."
+ },
+ {
+  "item": [
+   "MAXTube - 1/2x1/2",
+   "MAXTube - 1/2x1/2 with Grid Pattern 4-Sides - 47in",
+   "rev"
+  ],
+  "kind": "box tube",
+  "why": "REV page: 0.06in (1/16) wall, 6061, 47in, grid on 4 sides. Reads size 0.5x0.5, wall 0.063, pattern grid, cut 47, line maxtube."
+ },
+ {
+  "item": [
+   "Polycarbonate and Silicone Tubing Kit",
+   "Polycarbonate Tube Only",
+   "andymark"
+  ],
+  "kind": "round tube",
+  "why": "AndyMark page: polycarbonate tube 1.25in OD, 1.125in ID, 47in. Reads od 1.25, id 1.125, polycarbonate, len 47."
+ },
+ {
+  "item": [
+   "Polycarbonate and Silicone Tubing Kit",
+   "Full Kit",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "A kit (polycarbonate tube plus silicone sleeve) never matches a single part."
+ },
+ {
+  "item": [
+   "Polycarbonate and Silicone Tubing Kit",
+   "Silicon Tubing Only",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "The page gives no OD, wall or durometer for the silicone sleeve, so it can't be matched."
+ },
+ {
+  "item": [
+   "1/2 in. Hex Ratchet Plate",
+   "",
+   "andymark"
+  ],
+  "kind": "ratchet plate",
+  "why": "WCP ratchet plate resold by AndyMark; bore hex0.5."
+ },
+ {
+  "item": [
+   "Ratchet Sport Gear",
+   "",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Ratchet Sport gearbox part."
+ },
+ {
+  "item": [
+   "24 in. x 47 in. Orange Peel Black HDPE Sheet",
+   "",
+   "andymark"
+  ],
+  "kind": "sheet",
+  "why": "Thick 0.5 (AM page), hdpe, area 48x24."
+ },
+ {
+  "item": [
+   "47 in. x 24 in. ACM Sheets",
+   "Black",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Only ACM sheet in the catalog; REV MAXComposite is SRPP (REV page)."
+ },
+ {
+  "item": [
+   "FTC Power Switch with Bracket",
+   "",
+   "andymark"
+  ],
+  "kind": "ftc power switch",
+  "why": "Make andymark."
+ },
+ {
+  "item": [
+   "Switch Cable and Bracket",
+   "",
+   "rev"
+  ],
+  "kind": "ftc power switch",
+  "why": "Make rev."
+ },
+ {
+  "item": [
+   "1 Hole x 1 Hole Bracket",
+   "",
+   "andymark"
+  ],
+  "kind": "angle bracket",
+  "why": "Punch unknown, make andymark."
+ },
+ {
+  "item": [
+   "3 Hole x 1 Hole Bracket",
+   "",
+   "andymark"
+  ],
+  "kind": null,
+  "why": "Different shape; no equivalent."
+ },
+ {
+  "item": [
+   "Custom Colored 35A Durometer Compliant Stars",
+   "Red",
+   "andymark"
+  ],
+  "kind": "star wheel",
+  "why": "AndyMark page: 5 in. diameter, 1/2 in. hex bore, 35A; colour from the variant."
+ },
+ {
+  "item": [
+   "Custom Colored 35A Durometer Compliant Stars",
+   "Yellow",
+   "andymark"
+  ],
+  "kind": "star wheel",
+  "why": "Same custom 35A 5\" 1/2\" hex star in yellow."
+ },
+ {
+  "item": [
+   "Permabond 737 Instant Black 1 fl oz",
+   "",
+   "andymark"
+  ],
+  "kind": "instant adhesive",
+  "why": "Black toughened instant adhesive, 1 fl oz."
+ },
+ {
+  "item": [
+   "Loctite 380 Instant Adhesive Black Toughened (1oz)",
+   "",
+   "wcp"
+  ],
+  "kind": "instant adhesive",
+  "why": "Black toughened instant adhesive, 1 oz."
+ },
+ {
+  "item": [
+   "DP420 Off-White Epoxy Adhesive (1.69 fl oz)",
+   "",
+   "wcp"
+  ],
+  "kind": null,
+  "why": "Epoxy, not an instant adhesive; no equivalent at another vendor."
+ },
+ {
+  "item": [
+   "120 Ohm Axial Resistors",
+   "",
+   "ctre"
+  ],
+  "kind": "can terminator",
+  "why": "A 120 ohm axial resistor sold for CAN termination (CTRE page: 25-pack, 1/4 W)."
+ },
+ {
+  "item": [
+   "CAN Terminating Resistor",
+   "",
+   "andymark"
+  ],
+  "kind": "can terminator",
+  "why": "AndyMark's bare 120 ohm 1/2 W CAN terminating resistor."
+ },
+ {
+  "item": [
+   "CAN Terminator Pack",
+   "",
+   "rev"
+  ],
+  "kind": null,
+  "why": "A pre-wired pair of terminator boards with connectors (REV page). Nothing in the catalog is equivalent."
+ },
+ {
+  "item": [
+   "12V Individually Addressable LEDs",
+   "",
+   "ttb"
+  ],
+  "kind": "led strip",
+  "why": "TTB's page states a 16.4 ft (5 m), 12 V, individually addressable strip."
+ },
+ {
+  "item": [
+   "Speed Option - Slow - 10 Tooth Pinions for 2 Motor Drivetrain Gearbox - Through Bore",
+   "",
+   "rev"
+  ],
+  "kind": null,
+  "why": "REV 2-pack of REV-21-1998 that names no pitch or bore: stays unread, and its SKU twin with the single NEO pinion carries the match."
+ },
+ {
+  "item": [
+   "Throughbore Encoder Wire Bundle",
+   "",
+   "ctre"
+  ],
+  "kind": "throughbore wire bundle",
+  "why": "CTRE's ThroughBore encoder wire bundle."
+ },
+ {
+  "item": [
+   "WCP ThroughBore Powered by CANcoder Wire Bundle",
+   "",
+   "wcp"
+  ],
+  "kind": "throughbore wire bundle",
+  "why": "WCP's listing of the same ThroughBore wire bundle; it must not read as a cancoder."
+ }
+]
