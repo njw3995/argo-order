@@ -1,0 +1,38 @@
+{
+  "name": "argo-order",
+  "version": "1.0.0",
+  "description": "One parts list across 17 FRC vendors. Add from any product page, then fill each vendor's cart in one click.",
+  "license": "GPL-3.0-only",
+  "author": "Nick Wight",
+  "homepage": "https://order.argofrc.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/njw3995/argo-order.git"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "demo": "wxt build && node server/demo.mjs",
+    "compile": "tsc --noEmit",
+    "test": "vitest run",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "happy-dom": "^21.0.4",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.2",
+    "vitest": "^4.1.12",
+    "wxt": "^0.21.5"
+  }
+}
